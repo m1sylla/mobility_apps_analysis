@@ -1,0 +1,1631 @@
+﻿Report_Name,Extension,Size_MB,Subfolder
+ch_mobility_carsharing,.json,10.67,Car Sharing & Rental
+com_autonomy_autonomyconsumer,.json,8.58,Car Sharing & Rental
+com_autzu_autzuAndroid,.json,7.72,Car Sharing & Rental
+com_avantcar_a2go,.json,5.4,Car Sharing & Rental
+com_car2go,.json,9.28,Car Sharing & Rental
+com_carshering,.json,7.92,Car Sharing & Rental
+com_citycar_flutter,.json,10.83,Car Sharing & Rental
+com_clevercommute_CleverCommute,.json,12.25,Car Sharing & Rental
+com_commutewithenterprise_mobile,.json,8.88,Car Sharing & Rental
+com_getyugo_app,.json,9.57,Car Sharing & Rental
+com_justgo_mycar,.json,9.52,Car Sharing & Rental
+com_letzrent_letzrentnew,.json,8.08,Car Sharing & Rental
+com_myweels_customer,.json,8.45,Car Sharing & Rental
+com_neo_moovee,.json,11.41,Car Sharing & Rental
+com_okmobility_app,.json,9.38,Car Sharing & Rental
+com_primeleasing_citybee,.json,6.9,Car Sharing & Rental
+com_rcimobility_renaultmobility_b2c,.json,10.06,Car Sharing & Rental
+com_rentalcollectorsapp,.json,10.92,Car Sharing & Rental
+com_selfdrive_application,.json,7,Car Sharing & Rental
+com_sixt_reservation,.json,5.33,Car Sharing & Rental
+com_sogeti_inblue_free2move,.json,9.63,Car Sharing & Rental
+com_sogeti_inblue_movinblue,.json,9.63,Car Sharing & Rental
+com_umob_umob,.json,10.14,Car Sharing & Rental
+com_vulog_carshare_oa_ridesharecarz_prod,.json,10.78,Car Sharing & Rental
+com_wegocarsharing,.json,9.09,Car Sharing & Rental
+com_whip_android,.json,6.63,Car Sharing & Rental
+de_leaseplan_sharing_app,.json,6.33,Car Sharing & Rental
+fr_karos_karos_app,.json,7.9,Car Sharing & Rental
+io_vay_rider,.json,10.24,Car Sharing & Rental
+it_moveplus_easymoove_user,.json,4.22,Car Sharing & Rental
+moveo_GoTo,.json,7.84,Car Sharing & Rental
+my_trevo_trevoapp,.json,7.48,Car Sharing & Rental
+za_octys_avis,.json,11.07,Car Sharing & Rental
+app_easycharging_app,.json,6.74,EV Charging
+app_tapelectric_tap,.json,10.3,EV Charging
+ba_ego_emobility_app,.json,10.84,EV Charging
+be_mobilityplus_app,.json,10.91,EV Charging
+com_addenergie_reseauver,.json,8.64,EV Charging
+com_app_p3347CB,.json,8.68,EV Charging
+com_autel_charge,.json,3.92,EV Charging
+com_b01t_evcalculator,.json,11.09,EV Charging
+com_battermachine_drev,.json,7.36,EV Charging
+com_beenergised_chargemobile_postch,.json,10.56,EV Charging
+com_bimbimllc_superchargersfortesla,.json,11.27,EV Charging
+com_bonnet,.json,5.48,EV Charging
+com_bpm_chargemod,.json,11.21,EV Charging
+com_bpm_evboost,.json,11.24,EV Charging
+com_bpm_flashapp,.json,11.35,EV Charging
+com_chargefinder_app,.json,10.62,EV Charging
+com_chargefox_android,.json,10.97,EV Charging
+com_chargeglobal,.json,6.7,EV Charging
+com_chargemap_beta_android,.json,8.81,EV Charging
+com_chargepass_presto,.json,9.12,EV Charging
+com_chargerpile_hengyi,.json,3.8,EV Charging
+com_chargerplus_app,.json,11.9,EV Charging
+com_chargeruae_customer,.json,10.7,EV Charging
+com_Chargerzilla_app,.json,10.12,EV Charging
+com_chargesmart_evc_mobile,.json,10.87,EV Charging
+com_cleevio_ionity_android_app,.json,10.89,EV Charging
+com_coulombtech,.json,10.25,EV Charging
+com_crosschasm_evchargerlocator,.json,7.24,EV Charging
+com_driivz_emp,.json,9.03,EV Charging
+com_driivz_mobile_android_esb_driver,.json,8.88,EV Charging
+com_driivz_mobile_android_evgo_driver,.json,9.16,EV Charging
+com_dufercoenergia_dmobility,.json,8.45,EV Charging
+com_echargeks_app,.json,10.83,EV Charging
+com_efill,.json,7.7,EV Charging
+com_electricroutes_planner,.json,3.41,EV Charging
+com_electrikmobility,.json,7.41,EV Charging
+com_electrip_app,.json,5.41,EV Charging
+com_enbw_ev,.json,7.29,EV Charging
+com_etecnic_evchargenew,.json,12.16,EV Charging
+com_evconnect_ionic,.json,10.61,EV Charging
+com_EVGATEWAY,.json,7.45,EV Charging
+com_evjungle_app,.json,9.96,EV Charging
+com_evmatch_EVMatch,.json,10.38,EV Charging
+com_evokesystems_evoke,.json,9.76,EV Charging
+com_evplus_app,.json,10.68,EV Charging
+com_ev_charging_time_calculator_v_1,.json,11.52,EV Charging
+com_eway,.json,10.32,EV Charging
+com_eway_charging,.json,11.28,EV Charging
+com_exicom_android_spinev,.json,11.65,EV Charging
+com_f2m_esolutions_esolutions,.json,7.88,EV Charging
+com_fortum_charge_plugngo,.json,6.74,EV Charging
+com_fortum_evplus,.json,10.68,EV Charging
+com_galsenstudio_teslasuperchargers,.json,11.33,EV Charging
+com_greenflux_charge_assist,.json,10.55,EV Charging
+com_greenyellow_app,.json,10.38,EV Charging
+com_grid_application,.json,9.31,EV Charging
+com_headupnav_chargingstations,.json,11.03,EV Charging
+com_hedinit_hedinsupercharge,.json,6.87,EV Charging
+com_homechargermobile,.json,10.72,EV Charging
+com_hydra_evcharging,.json,9.87,EV Charging
+com_iternio_abrpapp,.json,7.11,EV Charging
+com_joltcharge_mobile,.json,8.33,EV Charging
+com_makinindia_evc,.json,9.64,EV Charging
+com_mercedes_benz_customer_solution_mobilechargingsystem,.json,10.26,EV Charging
+com_montaapp_monta,.json,6.89,EV Charging
+com_namp_zeon,.json,10.16,EV Charging
+com_onroad_plug,.json,11.39,EV Charging
+com_placetoplug_elecchargepoints,.json,11.08,EV Charging
+com_pla_embobility,.json,11.39,EV Charging
+com_plugz_app50five,.json,8.77,EV Charging
+com_polytron_ev_app,.json,11.88,EV Charging
+com_raquun_pgd,.json,11.41,EV Charging
+com_repower_plugnroll,.json,8.11,EV Charging
+com_riddhasoft_evfastcharger,.json,6.25,EV Charging
+com_ridecharge_android_taximagic,.json,5.09,EV Charging
+com_saascharge_mobile_smart,.json,8.73,EV Charging
+com_tatapower_evapp,.json,8.52,EV Charging
+com_teltonika_ems_ev,.json,6.62,EV Charging
+com_universalev_android,.json,9.63,EV Charging
+com_xatori_Plugshare,.json,6.6,EV Charging
+com_xealenergy_android_xealnfc,.json,9.55,EV Charging
+com_xitaso_plugsurfing,.json,10.25,EV Charging
+com_zeborne_zms,.json,10.17,EV Charging
+dev_abodnya_evua,.json,11.85,EV Charging
+de_newinergy_monta_click2charge,.json,6.89,EV Charging
+de_pnpq_charginglocator,.json,10.64,EV Charging
+dk_applimate_superchargers,.json,9.89,EV Charging
+electric_vehicule_calculator,.json,11.1,EV Charging
+elec_romania_client,.json,7.02,EV Charging
+energy_ev_app,.json,11.22,EV Charging
+energy_ev_ngma_us_app,.json,11.11,EV Charging
+energy_ev_ngny_us_app,.json,11.37,EV Charging
+energy_octopus_electricjuice_android,.json,8.6,EV Charging
+es_iberdrola_recargaverde,.json,3.59,EV Charging
+es_ree_mapareve,.json,12.27,EV Charging
+fr_chargeprice_app,.json,9.92,EV Charging
+fr_evmap_wellborne_app,.json,10.84,EV Charging
+hk_com_cstl_evcs_intl_evenergy,.json,10.37,EV Charging
+in_evarc,.json,11.57,EV Charging
+io_ampup_app,.json,10.86,EV Charging
+lu_enovos_electric,.json,9.4,EV Charging
+net_vonforst_evmap,.json,10.97,EV Charging
+no_supercharge_evcharge,.json,8.36,EV Charging
+onion_ev_charger,.json,12.02,EV Charging
+ph_com_solarius_app,.json,10.89,EV Charging
+pl_greenway_evcharge,.json,9.02,EV Charging
+si_megatel_emobility_cp_app,.json,10.75,EV Charging
+th_mea_evcharger,.json,7.97,EV Charging
+ua_com_yasno_cp_app,.json,10.68,EV Charging
+uk_co_be_ev_be_evapp,.json,8.39,EV Charging
+uk_co_ulterium_evchargeapp,.json,9.8,EV Charging
+app_driverscare_fleethub,.json,8.63,"Fleet, Logistics & Delivery"
+bg_gps_fleetexpert,.json,10.42,"Fleet, Logistics & Delivery"
+com_agiledge_myatom,.json,11.19,"Fleet, Logistics & Delivery"
+com_agorisk_AgoFORE,.json,8.05,"Fleet, Logistics & Delivery"
+com_amberconnectfleet_dev,.json,6.88,"Fleet, Logistics & Delivery"
+com_arifleet_aridriver,.json,10.85,"Fleet, Logistics & Delivery"
+com_armada_ksafleetdriverapp,.json,8.98,"Fleet, Logistics & Delivery"
+com_arobs_trackgps,.json,11.74,"Fleet, Logistics & Delivery"
+com_arval_fleetsharing,.json,6.23,"Fleet, Logistics & Delivery"
+com_att_afmfe,.json,6.68,"Fleet, Logistics & Delivery"
+com_azuga_smartfleet,.json,3.63,"Fleet, Logistics & Delivery"
+com_cabify_logistics,.json,10.49,"Fleet, Logistics & Delivery"
+com_cargotour_app,.json,3.41,"Fleet, Logistics & Delivery"
+com_chevin_mobile,.json,8.47,"Fleet, Logistics & Delivery"
+com_contigo_android,.json,8.86,"Fleet, Logistics & Delivery"
+com_ctrip_inter_driver,.json,4.2,"Fleet, Logistics & Delivery"
+com_didiglobal_fleet,.json,4.6,"Fleet, Logistics & Delivery"
+com_dkveuroservice_mobileappkit,.json,3.76,"Fleet, Logistics & Delivery"
+com_driverfleet_driver,.json,5.72,"Fleet, Logistics & Delivery"
+com_driveroo_fleet,.json,8.09,"Fleet, Logistics & Delivery"
+com_drivin_mobile_app,.json,9.93,"Fleet, Logistics & Delivery"
+com_eaglefleet_redtaxi,.json,5.54,"Fleet, Logistics & Delivery"
+com_eclerx_services_android_fs,.json,11.21,"Fleet, Logistics & Delivery"
+com_ecofleet_mobile,.json,10.73,"Fleet, Logistics & Delivery"
+com_etoll,.json,9.44,"Fleet, Logistics & Delivery"
+com_eurowag_fleetcore,.json,9.42,"Fleet, Logistics & Delivery"
+com_eurowag_telematics,.json,10.05,"Fleet, Logistics & Delivery"
+com_everest_fleet,.json,8.91,"Fleet, Logistics & Delivery"
+com_evnnovator_fleet,.json,8.12,"Fleet, Logistics & Delivery"
+com_fleetboard_app_driver,.json,4.47,"Fleet, Logistics & Delivery"
+com_fleetcomplete_fcplus,.json,10.73,"Fleet, Logistics & Delivery"
+com_fleetcomplete_p1_mobile,.json,8.42,"Fleet, Logistics & Delivery"
+com_fleetcor_fleetpay,.json,8.83,"Fleet, Logistics & Delivery"
+com_fleethunter_gps,.json,8.22,"Fleet, Logistics & Delivery"
+com_fleethunt_neo,.json,9.77,"Fleet, Logistics & Delivery"
+com_fleetio_go_app,.json,9.03,"Fleet, Logistics & Delivery"
+com_fleetrock_fleetrock,.json,11.49,"Fleet, Logistics & Delivery"
+com_fleetviewsolutions_telematics,.json,10.98,"Fleet, Logistics & Delivery"
+com_fleet_note_app,.json,7.61,"Fleet, Logistics & Delivery"
+com_ForesightIntelligence_FleetIntelligence,.json,8.02,"Fleet, Logistics & Delivery"
+com_frotcom_fleetmanager,.json,6.77,"Fleet, Logistics & Delivery"
+com_geotab_mygeotab,.json,12.02,"Fleet, Logistics & Delivery"
+com_getride_driverapp,.json,7.74,"Fleet, Logistics & Delivery"
+com_gigm,.json,8.46,"Fleet, Logistics & Delivery"
+com_gpsfleetmanager,.json,9.42,"Fleet, Logistics & Delivery"
+com_gurtam_wialon_client,.json,9.2,"Fleet, Logistics & Delivery"
+com_hashlog_smserviceapp,.json,10.29,"Fleet, Logistics & Delivery"
+com_hellotracks,.json,9.88,"Fleet, Logistics & Delivery"
+com_hifleet_plus,.json,5.22,"Fleet, Logistics & Delivery"
+com_hub_driver,.json,10.02,"Fleet, Logistics & Delivery"
+com_icabbi_fleetcars,.json,10.68,"Fleet, Logistics & Delivery"
+com_indofast_fleet,.json,9.13,"Fleet, Logistics & Delivery"
+com_innovemind_taximeter,.json,11.03,"Fleet, Logistics & Delivery"
+com_ionicframework_fleet,.json,7.69,"Fleet, Logistics & Delivery"
+com_joyride_driverv3,.json,10.75,"Fleet, Logistics & Delivery"
+com_jrs_truckinspection,.json,9.49,"Fleet, Logistics & Delivery"
+com_keeptruckin_android_fleet,.json,9.86,"Fleet, Logistics & Delivery"
+com_kite_mobility,.json,8.86,"Fleet, Logistics & Delivery"
+com_kttelematic_triptracker,.json,10.04,"Fleet, Logistics & Delivery"
+com_lalamove_global_driver_sea,.json,3.08,"Fleet, Logistics & Delivery"
+com_launchmobility_driverapp,.json,9.31,"Fleet, Logistics & Delivery"
+com_lmwn_lineman_linemandriver,.json,8.31,"Fleet, Logistics & Delivery"
+com_mapon_mapongo_2021,.json,3.31,"Fleet, Logistics & Delivery"
+com_marstelematicsclient_android,.json,10.84,"Fleet, Logistics & Delivery"
+com_michelinconnectedfleet_mconnect,.json,5.25,"Fleet, Logistics & Delivery"
+com_mixtelematics_mixfleet_manager,.json,10.68,"Fleet, Logistics & Delivery"
+com_movcar,.json,8.26,"Fleet, Logistics & Delivery"
+com_naviexpert_telematics_b2b,.json,7.83,"Fleet, Logistics & Delivery"
+com_notilus_yourway,.json,11.33,"Fleet, Logistics & Delivery"
+com_onerideet_onedriver,.json,12.08,"Fleet, Logistics & Delivery"
+com_onestepgps_onestepgps,.json,10.77,"Fleet, Logistics & Delivery"
+com_penske_myfleet,.json,8.34,"Fleet, Logistics & Delivery"
+com_phonegap_traceusGeo,.json,10.92,"Fleet, Logistics & Delivery"
+com_polstargps_polnav_mobile,.json,10.28,"Fleet, Logistics & Delivery"
+com_powerfleet_manager,.json,11.89,"Fleet, Logistics & Delivery"
+com_proficio_commutedriver,.json,10.7,"Fleet, Logistics & Delivery"
+com_projectgics_drop,.json,11.76,"Fleet, Logistics & Delivery"
+com_projectgics_drop_driver,.json,11.76,"Fleet, Logistics & Delivery"
+com_quartix_mobiletracking,.json,9.85,"Fleet, Logistics & Delivery"
+com_radiuspaymentsolutions_eroute_uk_android,.json,8.78,"Fleet, Logistics & Delivery"
+com_radiuspaymentsolutions_wextelematics,.json,11.09,"Fleet, Logistics & Delivery"
+com_renault_trucks_optifleet,.json,10.41,"Fleet, Logistics & Delivery"
+com_renewage_loop,.json,8.29,"Fleet, Logistics & Delivery"
+com_rio_pocketfleet,.json,6.18,"Fleet, Logistics & Delivery"
+com_route4me_route4trucks,.json,3.36,"Fleet, Logistics & Delivery"
+com_safetransportset_safe_driver,.json,11,"Fleet, Logistics & Delivery"
+com_samsara_admin,.json,11.03,"Fleet, Logistics & Delivery"
+com_scope_fleetdrive,.json,9,"Fleet, Logistics & Delivery"
+com_sec_mobile,.json,8.44,"Fleet, Logistics & Delivery"
+com_seeworld_gljdw,.json,6.34,"Fleet, Logistics & Delivery"
+com_server93_mobile_fleet,.json,11.02,"Fleet, Logistics & Delivery"
+com_sipli_mobyfleet,.json,3.31,"Fleet, Logistics & Delivery"
+com_sixdays_truckerpath,.json,4.02,"Fleet, Logistics & Delivery"
+com_sparelabs_platform_driver_base,.json,8.63,"Fleet, Logistics & Delivery"
+com_spireon_fleet,.json,10.62,"Fleet, Logistics & Delivery"
+com_station_view,.json,11.32,"Fleet, Logistics & Delivery"
+com_swd_tracker,.json,8.8,"Fleet, Logistics & Delivery"
+com_sygic_truck,.json,9.72,"Fleet, Logistics & Delivery"
+com_synx_fleetmanager,.json,10.39,"Fleet, Logistics & Delivery"
+com_takteck_navitruck,.json,3.17,"Fleet, Logistics & Delivery"
+com_targatelematics_nm_carsharing,.json,11.03,"Fleet, Logistics & Delivery"
+com_tatamotors_fleetedge,.json,9.51,"Fleet, Logistics & Delivery"
+com_tecnoprotel_traceusmon,.json,10.61,"Fleet, Logistics & Delivery"
+com_teletype_smarttruckroute4,.json,8.86,"Fleet, Logistics & Delivery"
+com_telogis_nav6,.json,9.77,"Fleet, Logistics & Delivery"
+com_theporter_android_driverapp,.json,5.3,"Fleet, Logistics & Delivery"
+com_tomtom_business,.json,7.86,"Fleet, Logistics & Delivery"
+com_tomtom_gplay_navapp_gofleet,.json,6.4,"Fleet, Logistics & Delivery"
+com_toptrack_toptrackapp,.json,7.08,"Fleet, Logistics & Delivery"
+com_total_mycard_fleeteurope,.json,4.34,"Fleet, Logistics & Delivery"
+com_trackingpath_fleet,.json,3.55,"Fleet, Logistics & Delivery"
+com_transdev_mytransitmanager,.json,11.13,"Fleet, Logistics & Delivery"
+com_transport_fleety,.json,11.48,"Fleet, Logistics & Delivery"
+com_truckerguide_droid,.json,11.12,"Fleet, Logistics & Delivery"
+com_truckersreport_hammer,.json,3.34,"Fleet, Logistics & Delivery"
+com_truckmap_truckmap,.json,9.25,"Fleet, Logistics & Delivery"
+com_truckx_app,.json,7.7,"Fleet, Logistics & Delivery"
+com_ubercab_fleet,.json,4.28,"Fleet, Logistics & Delivery"
+com_vektortelekom_android_vservice,.json,7.4,"Fleet, Logistics & Delivery"
+com_verizonconnect_spotlightfleet_android,.json,8.6,"Fleet, Logistics & Delivery"
+com_villship_deliveryboy,.json,11.57,"Fleet, Logistics & Delivery"
+com_vimcar_fleet,.json,9.84,"Fleet, Logistics & Delivery"
+com_waylens_fleet,.json,6.68,"Fleet, Logistics & Delivery"
+com_webfleet_proapp,.json,11.21,"Fleet, Logistics & Delivery"
+com_wfl_app_manager_chevyflotasii,.json,10.55,"Fleet, Logistics & Delivery"
+com_wfl_app_manager_worldfleetii,.json,10.55,"Fleet, Logistics & Delivery"
+com_wnapp_id1719299352502,.json,11.74,"Fleet, Logistics & Delivery"
+com_yazhe_track_dswwebapp,.json,6.37,"Fleet, Logistics & Delivery"
+com_zeoauto_zeocircuit,.json,6.7,"Fleet, Logistics & Delivery"
+com_zingbusbtoc_zingbus,.json,4.27,"Fleet, Logistics & Delivery"
+fr_geotracking_fleettracking,.json,10.64,"Fleet, Logistics & Delivery"
+guru_telematics_mobile_droid,.json,10.06,"Fleet, Logistics & Delivery"
+hu_itrack_itrackmobile,.json,8.45,"Fleet, Logistics & Delivery"
+in_mtap_iincube_safetrax_driver,.json,9.75,"Fleet, Logistics & Delivery"
+io_fleetx,.json,4.44,"Fleet, Logistics & Delivery"
+io_moj_mobile_android_fleet_force_alpha_us,.json,8.98,"Fleet, Logistics & Delivery"
+ky_cigo,.json,8.57,"Fleet, Logistics & Delivery"
+lt_eurospektras_odysseus,.json,3.63,"Fleet, Logistics & Delivery"
+mrigapps_andriod_simplyfleet,.json,11.56,"Fleet, Logistics & Delivery"
+mr_senum_marqoubidriver,.json,11.11,"Fleet, Logistics & Delivery"
+net_mtmlink_driver,.json,11.07,"Fleet, Logistics & Delivery"
+org_vecfleet_io,.json,10.59,"Fleet, Logistics & Delivery"
+pickup_carts,.json,4.16,"Fleet, Logistics & Delivery"
+ru_proffit_fdp,.json,11.58,"Fleet, Logistics & Delivery"
+ru_yandex_taximeter,.json,3.87,"Fleet, Logistics & Delivery"
+se_scania_fms,.json,5.52,"Fleet, Logistics & Delivery"
+sirch_fleetster_de,.json,7.97,"Fleet, Logistics & Delivery"
+zedTarc_zig_zig,.json,7.68,"Fleet, Logistics & Delivery"
+app_com_velvioo,.json,7.1,Micromobility & Bike_Scooter Sharing
+bike_hopp,.json,9.8,Micromobility & Bike_Scooter Sharing
+com_amco_bikesharing,.json,10.93,Micromobility & Bike_Scooter Sharing
+com_anChen_Scooter,.json,11.8,Micromobility & Bike_Scooter Sharing
+com_beescooters_android,.json,9.11,Micromobility & Bike_Scooter Sharing
+com_biketownpdx,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_blitzscooter_android,.json,9.09,Micromobility & Bike_Scooter Sharing
+com_citibikenyc_citibike,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_electricescooter_electricscooter,.json,12.38,Micromobility & Bike_Scooter Sharing
+com_escooterapp,.json,6.44,Micromobility & Bike_Scooter Sharing
+com_felyx_android,.json,8.88,Micromobility & Bike_Scooter Sharing
+com_fly_ebike,.json,8.56,Micromobility & Bike_Scooter Sharing
+com_forcompany_onsharing,.json,8.63,Micromobility & Bike_Scooter Sharing
+com_gobikes_customer,.json,12.09,Micromobility & Bike_Scooter Sharing
+com_greenbike_android,.json,8.45,Micromobility & Bike_Scooter Sharing
+com_HB_EWHEELS,.json,2.02,Micromobility & Bike_Scooter Sharing
+com_hellobike_anole,.json,11.4,Micromobility & Bike_Scooter Sharing
+com_hhyu_neuron,.json,6.25,Micromobility & Bike_Scooter Sharing
+com_iddi_rollplus_prod,.json,11.59,Micromobility & Bike_Scooter Sharing
+com_jasionride_bike,.json,9.28,Micromobility & Bike_Scooter Sharing
+com_jetscooters,.json,6.13,Micromobility & Bike_Scooter Sharing
+com_joyride_epicscooters,.json,8.72,Micromobility & Bike_Scooter Sharing
+com_joyride_goat,.json,9.05,Micromobility & Bike_Scooter Sharing
+com_kcq_kcqscooter,.json,7.27,Micromobility & Bike_Scooter Sharing
+com_leafrides_android,.json,9.41,Micromobility & Bike_Scooter Sharing
+com_limebike,.json,5.71,Micromobility & Bike_Scooter Sharing
+com_lyft_android_austinapp,.json,4.1,Micromobility & Bike_Scooter Sharing
+com_lyft_android_bilbaoapp,.json,4.08,Micromobility & Bike_Scooter Sharing
+com_lyft_android_fortworthapp,.json,4.1,Micromobility & Bike_Scooter Sharing
+com_lyft_android_mexicocityapp,.json,3.91,Micromobility & Bike_Scooter Sharing
+com_lyft_android_rivasapp,.json,4.1,Micromobility & Bike_Scooter Sharing
+com_lyft_android_torontoapp,.json,4.08,Micromobility & Bike_Scooter Sharing
+com_lyft_android_zaragozaapp,.json,4.1,Micromobility & Bike_Scooter Sharing
+com_metromobility_mobile_share,.json,9.22,Micromobility & Bike_Scooter Sharing
+com_mobime_ecooltra,.json,8.88,Micromobility & Bike_Scooter Sharing
+com_motivateco_capitalbikeshare,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_motivateco_chicagoapp,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_motivateco_gobike,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_motivateco_hubway,.json,4.14,Micromobility & Bike_Scooter Sharing
+com_ng_scooter,.json,11.32,Micromobility & Bike_Scooter Sharing
+com_ogobikeride_app,.json,12.18,Micromobility & Bike_Scooter Sharing
+com_otoride_breezemobility,.json,8.03,Micromobility & Bike_Scooter Sharing
+com_otoride_elecride,.json,8.02,Micromobility & Bike_Scooter Sharing
+com_otoride_hfxescooters,.json,8.05,Micromobility & Bike_Scooter Sharing
+com_otoride_skyscooterapp,.json,8.02,Micromobility & Bike_Scooter Sharing
+com_pgt_veoride,.json,6.42,Micromobility & Bike_Scooter Sharing
+com_punicapp_whoosh,.json,6.01,Micromobility & Bike_Scooter Sharing
+com_ridedott_rider,.json,8.33,Micromobility & Bike_Scooter Sharing
+com_ridemovi_app,.json,10.03,Micromobility & Bike_Scooter Sharing
+com_santoyamo_nomorecars,.json,10.42,Micromobility & Bike_Scooter Sharing
+com_serim_heyscooter,.json,11.02,Micromobility & Bike_Scooter Sharing
+com_sharingos_hopon,.json,7.28,Micromobility & Bike_Scooter Sharing
+com_sincapscooter,.json,11.8,Micromobility & Bike_Scooter Sharing
+com_skoot_now,.json,10.56,Micromobility & Bike_Scooter Sharing
+com_soflowapp,.json,10.46,Micromobility & Bike_Scooter Sharing
+com_SonicMobility_sonic,.json,10.8,Micromobility & Bike_Scooter Sharing
+com_tier_app,.json,5.69,Micromobility & Bike_Scooter Sharing
+com_unicornmobility,.json,9.48,Micromobility & Bike_Scooter Sharing
+com_vulog_carshare_ff_beambikes_prod,.json,6.65,Micromobility & Bike_Scooter Sharing
+com_whee_android,.json,9.11,Micromobility & Bike_Scooter Sharing
+com_xaebike_lpbebike,.json,6.29,Micromobility & Bike_Scooter Sharing
+co_bird_android,.json,4.67,Micromobility & Bike_Scooter Sharing
+de_walberg_egret,.json,10.94,Micromobility & Bike_Scooter Sharing
+eu_beemo_impulse,.json,8.71,Micromobility & Bike_Scooter Sharing
+eu_behoppy_spain,.json,8.68,Micromobility & Bike_Scooter Sharing
+fr_geovelo,.json,6.61,Micromobility & Bike_Scooter Sharing
+io_app_cogo,.json,10.39,Micromobility & Bike_Scooter Sharing
+io_birota_urbike,.json,7.07,Micromobility & Bike_Scooter Sharing
+io_voiapp_charger,.json,10.04,Micromobility & Bike_Scooter Sharing
+io_voiapp_voi,.json,5.91,Micromobility & Bike_Scooter Sharing
+it_scp_micromobility_scooter,.json,9.15,Micromobility & Bike_Scooter Sharing
+mobi_stratus_hopr,.json,10.51,Micromobility & Bike_Scooter Sharing
+neonscooters_app,.json,8.79,Micromobility & Bike_Scooter Sharing
+org_bikecityguide,.json,10.6,Micromobility & Bike_Scooter Sharing
+pm_spin,.json,4.67,Micromobility & Bike_Scooter Sharing
+reby_mobility_app,.json,8.67,Micromobility & Bike_Scooter Sharing
+ru_emotion24_velorent_official,.json,6.97,Micromobility & Bike_Scooter Sharing
+sg_ario_scooter,.json,9.58,Micromobility & Bike_Scooter Sharing
+yoio_app,.json,8.66,Micromobility & Bike_Scooter Sharing
+app_meep,.json,7.66,Multimodal Mobility & MaaS
+at_mopoint_bestin_app,.json,6.33,Multimodal Mobility & MaaS
+com_aynamaas_app,.json,11.83,Multimodal Mobility & MaaS
+com_citymapper_app_release,.json,5.3,Multimodal Mobility & MaaS
+com_devspace_moovit,.json,8.69,Multimodal Mobility & MaaS
+com_fabernovel_ratp,.json,6.65,Multimodal Mobility & MaaS
+com_mobilityways_app,.json,10.97,Multimodal Mobility & MaaS
+com_mobility_olympus,.json,8.84,Multimodal Mobility & MaaS
+com_moveinsync_ets,.json,5.95,Multimodal Mobility & MaaS
+com_moveit_app_customer,.json,4.62,Multimodal Mobility & MaaS
+com_msoftworldwide_mobility,.json,9.1,Multimodal Mobility & MaaS
+com_trafi_android_tr,.json,9.58,Multimodal Mobility & MaaS
+com_vesputi_mobilitywallet,.json,11.59,Multimodal Mobility & MaaS
+com_vettica_maas_app,.json,8.83,Multimodal Mobility & MaaS
+com_ymobility_android,.json,9.69,Multimodal Mobility & MaaS
+com_yodiwo_yodicity_citizen,.json,8.77,Multimodal Mobility & MaaS
+co_mediatorium_zadarcityapp,.json,9.1,Multimodal Mobility & MaaS
+dk_commuteapp_app,.json,11.57,Multimodal Mobility & MaaS
+es_emtmadrid_mobility360,.json,8.68,Multimodal Mobility & MaaS
+go_mobility_app,.json,8.68,Multimodal Mobility & MaaS
+it_movesion_edenredmobility,.json,8.13,Multimodal Mobility & MaaS
+it_movesion_mobilitycompany,.json,8.15,Multimodal Mobility & MaaS
+jp_co_toyota_myroute,.json,6.98,Multimodal Mobility & MaaS
+jp_co_willer_maasapp,.json,5.84,Multimodal Mobility & MaaS
+jp_kansaimaas_app,.json,11.04,Multimodal Mobility & MaaS
+mobilitywallet_mdot_com,.json,7.69,Multimodal Mobility & MaaS
+mobility_plus_app,.json,11.36,Multimodal Mobility & MaaS
+move_mobility_app,.json,8.68,Multimodal Mobility & MaaS
+net_nuua_tripai,.json,10.76,Multimodal Mobility & MaaS
+prod_maasify_cayenne,.json,8.29,Multimodal Mobility & MaaS
+racv_mobility_tripgo,.json,9.54,Multimodal Mobility & MaaS
+au_gov_qld_tmr_traffic,.json,7.87,"Navigation, Traffic & Road Services"
+com_alk_copilot_mapviewer,.json,10.73,"Navigation, Traffic & Road Services"
+com_autonavi_minimap,.json,6.47,"Navigation, Traffic & Road Services"
+com_baidu_BaiduMap,.json,6.46,"Navigation, Traffic & Road Services"
+com_baladmaps,.json,7.71,"Navigation, Traffic & Road Services"
+com_barely_digital_vintrica_vintrica_app,.json,10.08,"Navigation, Traffic & Road Services"
+com_connectsmart_carpool_transit_gps_directions_rideshare_navigate,.json,3.45,"Navigation, Traffic & Road Services"
+com_dynavix_navigation,.json,5.87,"Navigation, Traffic & Road Services"
+com_generalmagic_magicearth,.json,11.74,"Navigation, Traffic & Road Services"
+com_gomywayva_transit_gps_drive_navigate_live_driving_virginia_nova_toll_metro_directions,.json,3.45,"Navigation, Traffic & Road Services"
+com_google_android_apps_maps,.json,5.44,"Navigation, Traffic & Road Services"
+com_google_android_apps_mapslite,.json,4.21,"Navigation, Traffic & Road Services"
+com_gpsinsight_manager,.json,10.25,"Navigation, Traffic & Road Services"
+com_gpsnavigationmaps_routefinder,.json,11.98,"Navigation, Traffic & Road Services"
+com_gpstuner_evnavigation,.json,9.15,"Navigation, Traffic & Road Services"
+com_gpstuner_vmax,.json,9.42,"Navigation, Traffic & Road Services"
+com_gpswox_client_lite,.json,10.94,"Navigation, Traffic & Road Services"
+com_gps_map_navigation_tracker_location_compass_handy,.json,6.1,"Navigation, Traffic & Road Services"
+com_gps_navigation_direction_find_route_map_ptl,.json,9.64,"Navigation, Traffic & Road Services"
+com_here_app_maps,.json,3.22,"Navigation, Traffic & Road Services"
+com_here_app_wego,.json,3.21,"Navigation, Traffic & Road Services"
+com_huawei_maps_app,.json,4.39,"Navigation, Traffic & Road Services"
+com_iogram_traffic,.json,11.39,"Navigation, Traffic & Road Services"
+com_itech_gps_navigation_find_route_map_globe_direction,.json,9.29,"Navigation, Traffic & Road Services"
+com_jaguar_routeplanner,.json,3.18,"Navigation, Traffic & Road Services"
+com_locnall_KimGiSa,.json,4.53,"Navigation, Traffic & Road Services"
+com_mapfactor_navigator,.json,3.47,"Navigation, Traffic & Road Services"
+com_mappy_app,.json,9.44,"Navigation, Traffic & Road Services"
+com_mmi_maps,.json,4.27,"Navigation, Traffic & Road Services"
+com_mmi_navimaps,.json,11.52,"Navigation, Traffic & Road Services"
+com_navigator_delhimetroapp,.json,12.22,"Navigation, Traffic & Road Services"
+com_navitel,.json,10.2,"Navigation, Traffic & Road Services"
+com_navitime_inbound_walk,.json,9.35,"Navigation, Traffic & Road Services"
+com_navitime_local_carnavitime,.json,5.49,"Navigation, Traffic & Road Services"
+com_nhn_android_nmap,.json,4.98,"Navigation, Traffic & Road Services"
+com_nunav_play,.json,8.39,"Navigation, Traffic & Road Services"
+com_ots_c08_vnetraffic,.json,8.47,"Navigation, Traffic & Road Services"
+com_roadlords_android,.json,7.56,"Navigation, Traffic & Road Services"
+com_roole_roolemap,.json,6.56,"Navigation, Traffic & Road Services"
+com_skt_tmap_ku,.json,5.27,"Navigation, Traffic & Road Services"
+com_socal511_app,.json,10.27,"Navigation, Traffic & Road Services"
+com_somyac_watch_gpsnavigation,.json,10.01,"Navigation, Traffic & Road Services"
+com_spgoficial_maps_metrodesantiago,.json,11.67,"Navigation, Traffic & Road Services"
+com_sygic_aura,.json,4.23,"Navigation, Traffic & Road Services"
+com_tomtom_speedcams_android_map,.json,6.4,"Navigation, Traffic & Road Services"
+com_undingen_maps4ktm,.json,5.84,"Navigation, Traffic & Road Services"
+com_viamichelin_android_viamichelinmobile,.json,10.19,"Navigation, Traffic & Road Services"
+com_virtualmaze_offlinemapnavigationtracker,.json,9.62,"Navigation, Traffic & Road Services"
+com_waze,.json,3.41,"Navigation, Traffic & Road Services"
+com_yango_maps_android,.json,4,"Navigation, Traffic & Road Services"
+com_zenthek_autozen,.json,3.6,"Navigation, Traffic & Road Services"
+gps_location_maps_navigation,.json,3.44,"Navigation, Traffic & Road Services"
+jp_co_yahoo_android_apps_map,.json,6.16,"Navigation, Traffic & Road Services"
+jp_co_yahoo_android_apps_navi,.json,6.99,"Navigation, Traffic & Road Services"
+kr_mappers_AtlanSmart,.json,8.62,"Navigation, Traffic & Road Services"
+navigation_location_maps_finder_directions_gps_gpsroutefinder,.json,10.28,"Navigation, Traffic & Road Services"
+net_daum_android_map,.json,3.92,"Navigation, Traffic & Road Services"
+net_probki_bgeo,.json,1.6,"Navigation, Traffic & Road Services"
+net_sharewire_Nycdot,.json,3.89,"Navigation, Traffic & Road Services"
+org_rajman_neshan_traffic_tehran_navigator,.json,6.76,"Navigation, Traffic & Road Services"
+pl_aqurat_automapa,.json,7.21,"Navigation, Traffic & Road Services"
+pl_naviexpert_market,.json,7.94,"Navigation, Traffic & Road Services"
+ru_dublgis_dgismobile,.json,7.05,"Navigation, Traffic & Road Services"
+ru_dublgis_dgismobile4preview,.json,7.07,"Navigation, Traffic & Road Services"
+ru_yandex_yandexmaps,.json,4,"Navigation, Traffic & Road Services"
+ru_yandex_yandexnavi,.json,4.01,"Navigation, Traffic & Road Services"
+vn_vietmap_live,.json,3.44,"Navigation, Traffic & Road Services"
+app_parkusher,.json,11.12,Parking
+au_gov_nsw_onegov_parknpay_release,.json,10.11,Parking
+com_amanoeurope_Xparc2,.json,6.89,Parking
+com_apcoaconnect,.json,9.6,Parking
+com_appstract_sms_parking_uae,.json,12.51,Parking
+com_axs_gocarpark,.json,11.21,Parking
+com_bikeep_app,.json,10.6,Parking
+com_cleverciti_react_native_rwc,.json,10.82,Parking
+com_delaware_empark,.json,7.32,Parking
+com_flowbirdhub_lethbridge_android,.json,10.96,Parking
+com_hotspot_hotspotmobile,.json,10.25,Parking
+com_infledge_newparking,.json,12.11,Parking
+com_integrapark_iparkmerel,.json,6.86,Parking
+com_intercomp_pafossmartparking,.json,10.6,Parking
+com_justpark_jp,.json,6.55,Parking
+com_neligrate_parkman,.json,8.72,Parking
+com_parkingcloud_parkingcloud,.json,10.84,Parking
+com_parkingpayments_consumerapp,.json,8.53,Parking
+com_parkmobile,.json,4.4,Parking
+com_parkunload_driver,.json,7.64,Parking
+com_parkwhiz_driverApp,.json,9.07,Parking
+com_parkwithpark_android,.json,8.28,Parking
+com_passportparking_mobile_lametro,.json,9.28,Parking
+com_passportparking_mobile_parkevanston,.json,7.98,Parking
+com_passportparking_mobile_transit_jta,.json,4.48,Parking
+com_paybyphone,.json,7.33,Parking
+com_psp_psppark,.json,10.42,Parking
+com_qpark_mobilepark_android,.json,10.54,Parking
+com_spothero_spothero,.json,7.38,Parking
+com_spplus_parking,.json,3.4,Parking
+com_unicell_pangoandroid,.json,8.88,Parking
+com_zenpark_mobile,.json,9.9,Parking
+co_uk_ringgo_android,.json,9.15,Parking
+ee_barking_app,.json,8.38,Parking
+eu_innovaapps_tpark_ro,.json,9.95,Parking
+fi_igl_eparking,.json,10.54,Parking
+group_flowbird_mpp,.json,6.88,Parking
+group_flowbird_parkdetroit,.json,3.75,Parking
+it_ssm_inpark,.json,8.34,Parking
+my_com_sabahsmartparking_sabahsmartparking,.json,11.25,Parking
+net_easypark_android,.json,4.42,Parking
+net_mobilityparc_app2,.json,8.86,Parking
+net_sharewire_parkhouston,.json,7.64,Parking
+net_sharewire_parking717,.json,7.63,Parking
+net_sharewire_parkmobilev2,.json,4.41,Parking
+nz_co_wilson_phonegap,.json,11.6,Parking
+one_japa_mobile,.json,11.32,Parking
+parkin_ae_dev,.json,5.16,Parking
+abudhabi_healthlink,.json,4.16,Public Transit & Commuter Services
+ac_transportation_jett,.json,10.41,Public Transit & Commuter Services
+alberapps_android_tiempobus,.json,11.2,Public Transit & Commuter Services
+appinventor_ai_pintuprasad422_Jaipurmetro2,.json,12.45,Public Transit & Commuter Services
+app_goplus_in_myapplication,.json,6.31,Public Transit & Commuter Services
+app_hkbus,.json,12.21,Public Transit & Commuter Services
+app_meep_cyprus_pame,.json,7.65,Public Transit & Commuter Services
+app_oktransit_newyork,.json,12.27,Public Transit & Commuter Services
+app_zophop,.json,8.95,Public Transit & Commuter Services
+at_oebb_ts,.json,10.57,Public Transit & Commuter Services
+au_com_metrotas_tripplanner,.json,11.3,Public Transit & Commuter Services
+au_com_opal_travel,.json,6.68,Public Transit & Commuter Services
+au_gov_vic_ptv,.json,9.97,Public Transit & Commuter Services
+au_gov_wa_pta_transperth,.json,10.83,Public Transit & Commuter Services
+barinov_subwayrouteplanner_free,.json,11.27,Public Transit & Commuter Services
+be_stib_mivb_mobile,.json,6.3,Public Transit & Commuter Services
+bg_znestorov_sofbus24_main,.json,9.97,Public Transit & Commuter Services
+br_com_buser_AppBuser,.json,9.94,Public Transit & Commuter Services
+br_com_cittabus,.json,4.65,Public Transit & Commuter Services
+br_com_metrosp_appmetro,.json,10.56,Public Transit & Commuter Services
+br_gov_df_metroapp,.json,9.04,Public Transit & Commuter Services
+by_iba_transport,.json,10.67,Public Transit & Commuter Services
+by_rw_client,.json,11.29,Public Transit & Commuter Services
+cat_ereza_properbusbcn,.json,11.25,Public Transit & Commuter Services
+cat_transportam_app,.json,10.87,Public Transit & Commuter Services
+ch_sbb_mobile_android_b2c,.json,4.63,Public Transit & Commuter Services
+cl_metro_mobile,.json,9.05,Public Transit & Commuter Services
+cn_metroman_transitjapan,.json,4.13,Public Transit & Commuter Services
+com_ahmedabad_metro_train,.json,6.53,Public Transit & Commuter Services
+com_akaikingyo_singbus,.json,10.75,Public Transit & Commuter Services
+com_alesig_centro,.json,9.64,Public Transit & Commuter Services
+com_amco_city_thessaloniki,.json,8.61,Public Transit & Commuter Services
+com_anilvasani_bostontransit,.json,11.43,Public Transit & Commuter Services
+com_anilvasani_myttc,.json,11.42,Public Transit & Commuter Services
+com_anilvasani_nyctransit,.json,11.43,Public Transit & Commuter Services
+com_appaspect_delhi_metroroute,.json,12,Public Transit & Commuter Services
+com_applidium_vianavigo,.json,4.59,Public Transit & Commuter Services
+com_apps_tmt,.json,11.2,Public Transit & Commuter Services
+com_apptastic_bostonsubwaymap,.json,11.09,Public Transit & Commuter Services
+com_apptastic_istanbulmetromap,.json,11.12,Public Transit & Commuter Services
+com_apptastic_madridmetromap,.json,11.11,Public Transit & Commuter Services
+com_apptastic_nycsubwaymap,.json,11.04,Public Transit & Commuter Services
+com_apptastic_stockholmcommute,.json,8.58,Public Transit & Commuter Services
+com_app_abhibus,.json,5.89,Public Transit & Commuter Services
+com_app_bart,.json,9.3,Public Transit & Commuter Services
+com_app_twokd_navxl,.json,3.55,Public Transit & Commuter Services
+com_apsrtc_online,.json,11.36,Public Transit & Commuter Services
+com_arad_realtime_metropoline,.json,10.8,Public Transit & Commuter Services
+com_arriva_bus,.json,9.31,Public Transit & Commuter Services
+com_asis_sotraandroid,.json,8.69,Public Transit & Commuter Services
+com_astroframe_seoulbus,.json,7.25,Public Transit & Commuter Services
+com_atlasyazilim_metrobulgaria,.json,11.2,Public Transit & Commuter Services
+com_att_android_tfa,.json,11.69,Public Transit & Commuter Services
+com_aum_nammametro,.json,5.97,Public Transit & Commuter Services
+com_autocab_taxibooker_metrocabs_harlow,.json,9.08,Public Transit & Commuter Services
+com_aveiro_papago,.json,6.37,Public Transit & Commuter Services
+com_azry_ttc_android_rustavi,.json,8.4,Public Transit & Commuter Services
+com_azry_wandio_ttc_android,.json,8.4,Public Transit & Commuter Services
+com_bahbusv2_app,.json,3.24,Public Transit & Commuter Services
+com_bangalore_metro_train,.json,6.38,Public Transit & Commuter Services
+com_beeplk_beep,.json,10.97,Public Transit & Commuter Services
+com_brightline_blapp,.json,7.61,Public Transit & Commuter Services
+com_busbud_android,.json,9.75,Public Transit & Commuter Services
+com_byimplication_sakay,.json,12.11,Public Transit & Commuter Services
+com_cairo_metro_app,.json,10.93,Public Transit & Commuter Services
+com_chinarailway_globalticketing,.json,2.13,Public Transit & Commuter Services
+com_choochoo_app,.json,8.23,Public Transit & Commuter Services
+com_cityflo_customer,.json,9.24,Public Transit & Commuter Services
+com_citygovapp_elpasosunmetro,.json,8.87,Public Transit & Commuter Services
+com_citynav_jakdojade_pl_android,.json,7.05,Public Transit & Commuter Services
+com_commuter_stockholm,.json,10.12,Public Transit & Commuter Services
+com_ctatracker_chicagotransitcta,.json,11.98,Public Transit & Commuter Services
+com_cubic_ctp_app,.json,9.89,Public Transit & Commuter Services
+com_dhakametrorail_app,.json,12.16,Public Transit & Commuter Services
+com_discoverukraine_metro_bangkok,.json,9.87,Public Transit & Commuter Services
+com_discoverukraine_metro_beijing,.json,9.87,Public Transit & Commuter Services
+com_discoverukraine_metro_cairo,.json,9.88,Public Transit & Commuter Services
+com_discoverukraine_metro_istanbul,.json,9.86,Public Transit & Commuter Services
+com_discoverukraine_metro_kualalumpur,.json,9.88,Public Transit & Commuter Services
+com_discoverukraine_metro_madrid,.json,9.87,Public Transit & Commuter Services
+com_discoverukraine_metro_nanjing,.json,9.87,Public Transit & Commuter Services
+com_discoverukraine_metro_porto,.json,9.88,Public Transit & Commuter Services
+com_discoverukraine_metro_shenzhen,.json,9.87,Public Transit & Commuter Services
+com_discoverukraine_metro_toronto,.json,9.88,Public Transit & Commuter Services
+com_dmrcbus_delhimetromap2021,.json,12.21,Public Transit & Commuter Services
+com_domosekai_cardreader,.json,5.41,Public Transit & Commuter Services
+com_dot_darbmobile,.json,9.64,Public Transit & Commuter Services
+com_downtownerapp_beavercreek,.json,7.86,Public Transit & Commuter Services
+com_downtownerapp_riderf,.json,8.86,Public Transit & Commuter Services
+com_downtownerapp_twinfalls,.json,8.97,Public Transit & Commuter Services
+com_ech_bostonrail,.json,10.86,Public Transit & Commuter Services
+com_ecolane_indygo_app,.json,9.55,Public Transit & Commuter Services
+com_ecolane_selfservice_app,.json,9.55,Public Transit & Commuter Services
+com_edinburghtrams,.json,8,Public Transit & Commuter Services
+com_egged_egg,.json,8.2,Public Transit & Commuter Services
+com_emuntransport_emun,.json,11.43,Public Transit & Commuter Services
+com_etatransit,.json,9.65,Public Transit & Commuter Services
+com_fatattitude_buscheckersonda,.json,6.29,Public Transit & Commuter Services
+com_fgv_metrovalencia,.json,9.45,Public Transit & Commuter Services
+com_fgv_tram,.json,9.47,Public Transit & Commuter Services
+com_firstgroup_first_bus,.json,7.28,Public Transit & Commuter Services
+com_firstscotrail,.json,8.38,Public Transit & Commuter Services
+com_foxdev_metromapdoha,.json,11.35,Public Transit & Commuter Services
+com_frecuencias_metrobilbao,.json,12.21,Public Transit & Commuter Services
+com_fts_metro,.json,8.73,Public Transit & Commuter Services
+com_funforfones_android_dcmetro,.json,11.42,Public Transit & Commuter Services
+com_funforfones_android_lametro,.json,8.8,Public Transit & Commuter Services
+com_genfare_mobile2_gbmetro,.json,10.69,Public Transit & Commuter Services
+com_genfare_mobile2_rochester,.json,10.69,Public Transit & Commuter Services
+com_genfare_mobile2_stcloud,.json,10.69,Public Transit & Commuter Services
+com_gmv_cyprusbus2,.json,10.92,Public Transit & Commuter Services
+com_goder_busquerysystemtrain,.json,9,Public Transit & Commuter Services
+com_gorigeek_centralbus,.json,11.02,Public Transit & Commuter Services
+com_grigerlab_transport,.json,7.44,Public Transit & Commuter Services
+com_grigerlab_transport_tallin,.json,8.05,Public Transit & Commuter Services
+com_grofsoft_tripview_lite,.json,11.15,Public Transit & Commuter Services
+com_gujaratmetrorail_gmrcamddigitalticketing,.json,12.17,Public Transit & Commuter Services
+com_hketransport,.json,8.24,Public Transit & Commuter Services
+com_hmproductions_sgbuses,.json,11.15,Public Transit & Commuter Services
+com_imagedrome_jihachul,.json,9.05,Public Transit & Commuter Services
+com_indie_bustime,.json,10.64,Public Transit & Commuter Services
+com_indyzalab_transitia,.json,9.15,Public Transit & Commuter Services
+com_infotbm_tbm,.json,9.57,Public Transit & Commuter Services
+com_ingeniacom_salamanca,.json,9.09,Public Transit & Commuter Services
+com_ioki_wegweiser,.json,10.79,Public Transit & Commuter Services
+com_ionicframework_austronesiatwrail742342,.json,3.48,Public Transit & Commuter Services
+com_itequia_apptram,.json,8.14,Public Transit & Commuter Services
+com_jarg_transport_porto,.json,11.65,Public Transit & Commuter Services
+com_jsvmsoft_interurbanos,.json,10.48,Public Transit & Commuter Services
+com_justride_calgary,.json,4.35,Public Transit & Commuter Services
+com_justride_madisonwi,.json,5.12,Public Transit & Commuter Services
+com_justride_mmtco,.json,5.07,Public Transit & Commuter Services
+com_justride_ohioride,.json,3.94,Public Transit & Commuter Services
+com_justride_pgh,.json,4.38,Public Transit & Commuter Services
+com_justride_potmic,.json,5.15,Public Transit & Commuter Services
+com_justride_rtddenver,.json,4.3,Public Transit & Commuter Services
+com_justride_sacrt,.json,10.42,Public Transit & Commuter Services
+com_justride_scmca,.json,4.31,Public Transit & Commuter Services
+com_justride_suffolkny,.json,4.18,Public Transit & Commuter Services
+com_jxeeno_anytrip,.json,9.25,Public Transit & Commuter Services
+com_kai_kaiticketing,.json,0.91,Public Transit & Commuter Services
+com_kci_access,.json,11.38,Public Transit & Commuter Services
+com_kelbillet_gopili,.json,10.86,Public Transit & Commuter Services
+com_kentkart_ammanbus,.json,11.12,Public Transit & Commuter Services
+com_kentkart_cdamobile,.json,7.71,Public Transit & Commuter Services
+com_kingcabuser_user,.json,11.02,Public Transit & Commuter Services
+com_km_trans,.json,6.64,Public Transit & Commuter Services
+com_kontron_gorts,.json,10.72,Public Transit & Commuter Services
+com_kuchingmetro_my,.json,11.58,Public Transit & Commuter Services
+com_kyyti_ride_denver,.json,8.4,Public Transit & Commuter Services
+com_kyyti_ride_vamos,.json,10.24,Public Transit & Commuter Services
+com_lametro_losangelestransit,.json,12.17,Public Transit & Commuter Services
+com_lecipapp,.json,11.02,Public Transit & Commuter Services
+com_leoexpress_leoexpress,.json,5.73,Public Transit & Commuter Services
+com_levvit_latransit_tracker,.json,10.69,Public Transit & Commuter Services
+com_loby_app_URBIS,.json,3.85,Public Transit & Commuter Services
+com_loohp_hkbuseta,.json,10.29,Public Transit & Commuter Services
+com_lookmuse_sgdrbus,.json,11.31,Public Transit & Commuter Services
+com_lynxspa_prontotreno,.json,6.05,Public Transit & Commuter Services
+com_mapway_beijingmetro,.json,10.98,Public Transit & Commuter Services
+com_mapway_chicagometro,.json,10.97,Public Transit & Commuter Services
+com_mapway_global,.json,9.99,Public Transit & Commuter Services
+com_mapway_guangzhoumetro,.json,10.62,Public Transit & Commuter Services
+com_mapway_losangelesmetro,.json,10.97,Public Transit & Commuter Services
+com_mapway_torontosubway,.json,10.62,Public Transit & Commuter Services
+com_mbta_mobileapp,.json,4.3,Public Transit & Commuter Services
+com_mbta_tid_mbta_app,.json,11.98,Public Transit & Commuter Services
+com_mdv_TranslinkCompanion,.json,11.34,Public Transit & Commuter Services
+com_mediabeef_mwcog,.json,11.19,Public Transit & Commuter Services
+com_megahed_cairometro,.json,10.24,Public Transit & Commuter Services
+com_metalight_holabus_standard,.json,7.65,Public Transit & Commuter Services
+com_metroconnect3_app,.json,11.6,Public Transit & Commuter Services
+com_metromalaga,.json,10.58,Public Transit & Commuter Services
+com_metromisr_traveler_metromisrtraveler,.json,6.61,Public Transit & Commuter Services
+com_metrotaxi,.json,6.88,Public Transit & Commuter Services
+com_metrotaxis_stockport,.json,9.01,Public Transit & Commuter Services
+com_metrotrain_wmdev_singaporemetro,.json,11.4,Public Transit & Commuter Services
+com_metrowaydelhi_app,.json,10.52,Public Transit & Commuter Services
+com_metro_routefinder,.json,10.62,Public Transit & Commuter Services
+com_miin_citymetro,.json,11.45,Public Transit & Commuter Services
+com_mmrda,.json,10.68,Public Transit & Commuter Services
+com_mobispector_bustimes,.json,9.22,Public Transit & Commuter Services
+com_modeshift_arad,.json,8.68,Public Transit & Commuter Services
+com_modeshift_blagoevgrad,.json,8.68,Public Transit & Commuter Services
+com_modeshift_bta,.json,8.68,Public Transit & Commuter Services
+com_modeshift_burgas,.json,8.68,Public Transit & Commuter Services
+com_modeshift_focsani,.json,8.68,Public Transit & Commuter Services
+com_modeshift_freedom,.json,8.68,Public Transit & Commuter Services
+com_modeshift_kazanlak,.json,8.68,Public Transit & Commuter Services
+com_modeshift_meditur,.json,8.69,Public Transit & Commuter Services
+com_modeshift_mts,.json,8.68,Public Transit & Commuter Services
+com_modeshift_sctabarta,.json,8.68,Public Transit & Commuter Services
+com_modeshift_starazagora,.json,8.68,Public Transit & Commuter Services
+com_modeshift_ungheni,.json,8.68,Public Transit & Commuter Services
+com_momostorm_sgmrt,.json,11.68,Public Transit & Commuter Services
+com_montgomery_rideon,.json,6.47,Public Transit & Commuter Services
+com_mosko_bus,.json,10.67,Public Transit & Commuter Services
+com_movilixa_medellin,.json,11.19,Public Transit & Commuter Services
+com_movilixa_rutasmetrodf,.json,10.82,Public Transit & Commuter Services
+com_mowasalat_karwabus,.json,9.31,Public Transit & Commuter Services
+com_mpt_tallinjaapp,.json,7.65,Public Transit & Commuter Services
+com_mta_mobileapp,.json,8.44,Public Transit & Commuter Services
+com_mta_passapp,.json,11.21,Public Transit & Commuter Services
+com_mwasalatmisr,.json,9.88,Public Transit & Commuter Services
+com_mwasalat_shuttle_shuttle_app,.json,12.15,Public Transit & Commuter Services
+com_mxdata_dubaimetro_Market,.json,10.62,Public Transit & Commuter Services
+com_mysuru_commute,.json,11.08,Public Transit & Commuter Services
+com_navitime_transit_global,.json,8.5,Public Transit & Commuter Services
+com_neda_buseta,.json,10.09,Public Transit & Commuter Services
+com_njtransit_njtapp,.json,7.59,Public Transit & Commuter Services
+com_nobina_Tbums2,.json,11.04,Public Transit & Commuter Services
+com_norta_lepass,.json,6.02,Public Transit & Commuter Services
+com_ntacticsoftware_rigapublictransport,.json,8.39,Public Transit & Commuter Services
+com_nwfb,.json,7.57,Public Transit & Commuter Services
+com_nycsubway_newyorkmtamap,.json,12.31,Public Transit & Commuter Services
+com_nyctrans_it,.json,9.51,Public Transit & Commuter Services
+com_octa_init,.json,11.99,Public Transit & Commuter Services
+com_oktransportemadrid,.json,11.47,Public Transit & Commuter Services
+com_opinno_metrosevilla,.json,11.26,Public Transit & Commuter Services
+com_opl_transitnow,.json,10.24,Public Transit & Commuter Services
+com_ourbus_commuter,.json,3.49,Public Transit & Commuter Services
+com_pal_train,.json,4.48,Public Transit & Commuter Services
+com_pinelabs_bharatyatra,.json,10.71,Public Transit & Commuter Services
+com_pokeguide_pokeguide,.json,8.62,Public Transit & Commuter Services
+com_pournaras_metro,.json,11.51,Public Transit & Commuter Services
+com_proficio_commute,.json,9.72,Public Transit & Commuter Services
+com_provectus_public_transport,.json,9.63,Public Transit & Commuter Services
+com_qatarrail_QRailCustomerApp,.json,11.12,Public Transit & Commuter Services
+com_QRyde_Marketplace,.json,6.42,Public Transit & Commuter Services
+com_QRyde_MARTAOPP,.json,6.27,Public Transit & Commuter Services
+com_quitoapp,.json,10.08,Public Transit & Commuter Services
+com_ratp_toscane,.json,8.91,Public Transit & Commuter Services
+com_ravn_freebee,.json,6.67,Public Transit & Commuter Services
+com_rcrc_riyadhjourneyplanner,.json,8.87,Public Transit & Commuter Services
+com_rideco_abqridego,.json,7.95,Public Transit & Commuter Services
+com_rideco_flextransit,.json,7.95,Public Transit & Commuter Services
+com_rideco_houstonmetro,.json,7.94,Public Transit & Commuter Services
+com_rideco_omniridemobility,.json,7.95,Public Transit & Commuter Services
+com_rideco_plymouth,.json,7.95,Public Transit & Commuter Services
+com_rideco_weride,.json,7.95,Public Transit & Commuter Services
+com_ridemetro_houstontrip,.json,10.34,Public Transit & Commuter Services
+com_ridewithvia_ana_annarboraaata,.json,4.17,Public Transit & Commuter Services
+com_ridewithvia_brightonbolt,.json,4.12,Public Transit & Commuter Services
+com_ridewithvia_jar_jersy,.json,4.16,Public Transit & Commuter Services
+com_ridewithvia_lan_cityoglongmot,.json,4.16,Public Transit & Commuter Services
+com_ridewithvia_riotransit,.json,4.16,Public Transit & Commuter Services
+com_ridewithvia_slf_santaclaravta,.json,4.17,Public Transit & Commuter Services
+com_ridewithvia_uca_universityofchicago,.json,4.16,Public Transit & Commuter Services
+com_ridewithvia_wil_viaridewilson,.json,4.17,Public Transit & Commuter Services
+com_rohanmehta_subwaytime_subwaytime,.json,11.73,Public Transit & Commuter Services
+com_rta_rtadubai,.json,6.96,Public Transit & Commuter Services
+com_rta_suhail,.json,8.69,Public Transit & Commuter Services
+com_rtcsnv_rideRTC,.json,4.14,Public Transit & Commuter Services
+com_rwal_tmoney,.json,12.01,Public Transit & Commuter Services
+com_sac_zippass,.json,7.95,Public Transit & Commuter Services
+com_samleatherdale_tripwatch,.json,12.21,Public Transit & Commuter Services
+com_sancsoft_providearide,.json,11.31,Public Transit & Commuter Services
+com_scheung_sgbus,.json,12.23,Public Transit & Commuter Services
+com_semitan_tan,.json,8.64,Public Transit & Commuter Services
+com_seoulmetro_safety_keeper,.json,9.16,Public Transit & Commuter Services
+com_sfrta_SoFloGo,.json,6.18,Public Transit & Commuter Services
+com_sharjahrta,.json,10.35,Public Transit & Commuter Services
+com_shohoz_dtrainpwa,.json,4.79,Public Transit & Commuter Services
+com_silice_metropanama,.json,11.53,Public Transit & Commuter Services
+com_skedgo_client_waupaca,.json,8.81,Public Transit & Commuter Services
+com_sl_SLBiljetter,.json,9.11,Public Transit & Commuter Services
+com_sncf_ouigo,.json,10.56,Public Transit & Commuter Services
+com_snowballtech_rta,.json,11.08,Public Transit & Commuter Services
+com_softmaji_kanpurmetro,.json,12.21,Public Transit & Commuter Services
+com_sogral_mobile,.json,10.54,Public Transit & Commuter Services
+com_sparelabs_platform_rider_clovistransit,.json,10.33,Public Transit & Commuter Services
+com_sparelabs_platform_rider_coastal,.json,10.33,Public Transit & Commuter Services
+com_sparelabs_platform_rider_lametromicro,.json,10.33,Public Transit & Commuter Services
+com_sparelabs_platform_rider_mbtatheride,.json,10.31,Public Transit & Commuter Services
+com_sparelabs_platform_rider_metromicro,.json,10.35,Public Transit & Commuter Services
+com_spexco_flexcoder_ulasim_activities,.json,10.68,Public Transit & Commuter Services
+com_spokane_spokaneapp,.json,11.55,Public Transit & Commuter Services
+com_sraoss_dmrc,.json,8.52,Public Transit & Commuter Services
+com_stagecoach_stagecoachbus,.json,7.68,Public Transit & Commuter Services
+com_sube_app,.json,9.1,Public Transit & Commuter Services
+com_swash_transitworld_manchester,.json,10.42,Public Transit & Commuter Services
+com_swifttrans_pointe,.json,4.11,Public Transit & Commuter Services
+com_syncromatics_rtpi_columbus,.json,10.18,Public Transit & Commuter Services
+com_t7_busmap,.json,5.97,Public Transit & Commuter Services
+com_tam_way_mobiletickets,.json,10.72,Public Transit & Commuter Services
+com_terramarnetworks_tbs,.json,10.71,Public Transit & Commuter Services
+com_tfgm_beenetwork,.json,8.39,Public Transit & Commuter Services
+com_thairoute_busx,.json,9.58,Public Transit & Commuter Services
+com_themesbunch_dctransit,.json,11.43,Public Transit & Commuter Services
+com_themobilecompany_Onderweg,.json,8.11,Public Transit & Commuter Services
+com_thera_metrofacil,.json,10.33,Public Transit & Commuter Services
+com_therocketstudio_sgbustiming,.json,12.35,Public Transit & Commuter Services
+com_theroutingcompany_pingo_rider,.json,9.34,Public Transit & Commuter Services
+com_thetrainline,.json,4.39,Public Transit & Commuter Services
+com_thetransitapp_droid,.json,8.73,Public Transit & Commuter Services
+com_tincitymetro2_app,.json,7.69,Public Transit & Commuter Services
+com_tmoney_mkoreatourcard,.json,9.41,Public Transit & Commuter Services
+com_tokentransit_tokentransit,.json,10.29,Public Transit & Commuter Services
+com_tokyometro,.json,10.61,Public Transit & Commuter Services
+com_totaltransitapp_totaltransit,.json,9.65,Public Transit & Commuter Services
+com_towner_app,.json,11.36,Public Transit & Commuter Services
+com_trainose_android,.json,8,Public Transit & Commuter Services
+com_traintimetable_bangalorenammametro,.json,12.28,Public Transit & Commuter Services
+com_tramlinknottingham_netgo,.json,11.38,Public Transit & Commuter Services
+com_transportspb_app,.json,11.29,Public Transit & Commuter Services
+com_tranzmate,.json,5.06,Public Transit & Commuter Services
+com_trapezegroup_TFILive_nta,.json,8.51,Public Transit & Commuter Services
+com_tripshot_rider,.json,7.14,Public Transit & Commuter Services
+com_tripspark_myride_brandon,.json,9.3,Public Transit & Commuter Services
+com_tripspark_myride_omaha,.json,9.29,Public Transit & Commuter Services
+com_tripspark_passengerapp,.json,10.26,Public Transit & Commuter Services
+com_ttpapps_mata,.json,9.46,Public Transit & Commuter Services
+com_tuhinbairagi_meerutmetro,.json,9.69,Public Transit & Commuter Services
+com_uride_pax,.json,7.79,Public Transit & Commuter Services
+com_ventrachicago_riderapp,.json,11.2,Public Transit & Commuter Services
+com_vi_cms,.json,12.05,Public Transit & Commuter Services
+com_vnurban_hspeedtrain,.json,7.58,Public Transit & Commuter Services
+com_vsct_vsc_mobile_horaireetresa_android,.json,4.69,Public Transit & Commuter Services
+com_wekele_metroathens,.json,12.21,Public Transit & Commuter Services
+com_wemove_drivenbus,.json,8.44,Public Transit & Commuter Services
+com_whereismytrain_android,.json,7.55,Public Transit & Commuter Services
+com_winkgo,.json,10.14,Public Transit & Commuter Services
+com_wizway_nfcagent,.json,10.86,Public Transit & Commuter Services
+com_wmata_metropulse,.json,12.04,Public Transit & Commuter Services
+com_wmata_smartrip,.json,10.54,Public Transit & Commuter Services
+com_wmdev_metrotrains_riyadhmetroguide,.json,11.48,Public Transit & Commuter Services
+com_wowchinchow_metroHN,.json,12.12,Public Transit & Commuter Services
+com_wowchinchow_mrtSG,.json,12.36,Public Transit & Commuter Services
+com_xibis_trammanagement,.json,10.49,Public Transit & Commuter Services
+com_yallaya_metrometrobus,.json,6.81,Public Transit & Commuter Services
+com_yarratrams_tramtracker,.json,8.48,Public Transit & Commuter Services
+com_yatrirailways_yatri,.json,6.95,Public Transit & Commuter Services
+com_ybsgo_app,.json,4.36,Public Transit & Commuter Services
+com_yometro,.json,11.65,Public Transit & Commuter Services
+com_yorcard_tsymob,.json,10.79,Public Transit & Commuter Services
+com_zippybus_zippybus,.json,10.31,Public Transit & Commuter Services
+cota_plus,.json,4.16,Public Transit & Commuter Services
+co_bytemark_deldot,.json,8.68,Public Transit & Commuter Services
+co_bytemark_flamingo,.json,7.64,Public Transit & Commuter Services
+co_bytemark_nycf,.json,7.3,Public Transit & Commuter Services
+co_bytemark_presto,.json,4.49,Public Transit & Commuter Services
+co_bytemark_tgt,.json,8.9,Public Transit & Commuter Services
+co_fingerjoy_sgbus,.json,11.3,Public Transit & Commuter Services
+co_gov_metrodemedellin,.json,9.78,Public Transit & Commuter Services
+co_ke_getboda_apps_business,.json,9.26,Public Transit & Commuter Services
+cz_dpp_praguepublictransport,.json,7.9,Public Transit & Commuter Services
+cz_mafra_jizdnirady,.json,7.58,Public Transit & Commuter Services
+dcta_rider,.json,4.16,Public Transit & Commuter Services
+de_bvg_ticket,.json,11.86,Public Transit & Commuter Services
+de_hafas_android_cdt,.json,7.46,Public Transit & Commuter Services
+de_hafas_android_db,.json,7.98,Public Transit & Commuter Services
+de_hafas_android_irishrail,.json,8.09,Public Transit & Commuter Services
+de_hafas_android_sfmta,.json,5.6,Public Transit & Commuter Services
+de_hafas_android_translink,.json,6.9,Public Transit & Commuter Services
+de_pnpq_transportlocator,.json,10.64,Public Transit & Commuter Services
+dk_unwire_projects_dart,.json,5.23,Public Transit & Commuter Services
+dtc_deldot_gov_dotdtc,.json,10.67,Public Transit & Commuter Services
+dubai_rta,.json,4.16,Public Transit & Commuter Services
+easiphone_easibookbustickets,.json,8.07,Public Transit & Commuter Services
+edu_clemson_tigerscommute,.json,12.23,Public Transit & Commuter Services
+es_metromadrid_metroandroid,.json,8.07,Public Transit & Commuter Services
+eus_ctb_barikapp,.json,9.56,Public Transit & Commuter Services
+eu_baroncelli_oraritrenitalia,.json,10.84,Public Transit & Commuter Services
+eu_infobus_app,.json,3.54,Public Transit & Commuter Services
+eu_polishtrains_www_twa,.json,4.03,Public Transit & Commuter Services
+fj_com_vodafone_etransport,.json,11.22,Public Transit & Commuter Services
+fr_airweb_rabat,.json,7.62,Public Transit & Commuter Services
+fr_cts_strasbourg_ugo,.json,11.14,Public Transit & Commuter Services
+fr_viatransit_transpor,.json,8.55,Public Transit & Commuter Services
+get_microtransit,.json,4.16,Public Transit & Commuter Services
+gov_charlottenc_cats_catspass,.json,6.88,Public Transit & Commuter Services
+gov_panynj_pathuatapp,.json,9.8,Public Transit & Commuter Services
+hannover_rider,.json,4.16,Public Transit & Commuter Services
+hearsilent_busplus,.json,10.01,Public Transit & Commuter Services
+hrt_microtransit,.json,4.16,Public Transit & Commuter Services
+hr_intendanet_rtz,.json,3.68,Public Transit & Commuter Services
+hu_donmade_menetrend_perth,.json,8.49,Public Transit & Commuter Services
+hu_webvalto_bkkfutar,.json,8.8,Public Transit & Commuter Services
+ie_leapcard_tnfc,.json,9.67,Public Transit & Commuter Services
+info_mta_mymta,.json,10.69,Public Transit & Commuter Services
+in_mobility_cumta,.json,5.53,Public Transit & Commuter Services
+in_mtap_iincube_safetrax_shuttles,.json,8.76,Public Transit & Commuter Services
+in_redbus_android,.json,5,Public Transit & Commuter Services
+io_alfredohdz_metrocdmx,.json,11.64,Public Transit & Commuter Services
+io_goodservice_theweekendest,.json,11.18,Public Transit & Commuter Services
+io_padam_android_customer_flexiPevailes,.json,6.32,Public Transit & Commuter Services
+io_swvl_customer,.json,5.72,Public Transit & Commuter Services
+it_ccsevai_app,.json,8.61,Public Transit & Commuter Services
+it_italotreno,.json,10.35,Public Transit & Commuter Services
+jp_co_jorudan_nrkj,.json,3.42,Public Transit & Commuter Services
+jp_co_osakametro_maas_emetro_app,.json,10.61,Public Transit & Commuter Services
+jp_co_yahoo_android_apps_transit,.json,7.47,Public Transit & Commuter Services
+jp_nearme_nearme,.json,7.16,Public Transit & Commuter Services
+jp_tokyo_metro_kotsu_toei_naviapp,.json,11.08,Public Transit & Commuter Services
+keolis_example_gse_keolislecteurv1,.json,9.2,Public Transit & Commuter Services
+kh_gov_ppcba_citybus,.json,5.37,Public Transit & Commuter Services
+kr_co_tmoney_tia,.json,4.39,Public Transit & Commuter Services
+kz_avtobys_userapp,.json,11.27,Public Transit & Commuter Services
+kz_smsbus_nfc,.json,4.21,Public Transit & Commuter Services
+lt_sisp_itero_ticket_client,.json,10.73,Public Transit & Commuter Services
+lv_mobilly_android,.json,11.17,Public Transit & Commuter Services
+ma_ratpdev_casatramway,.json,9.14,Public Transit & Commuter Services
+miami_ondemand,.json,4.16,Public Transit & Commuter Services
+mobility_ecolane_com,.json,7.69,Public Transit & Commuter Services
+mo_gov_dsat_bis,.json,9.09,Public Transit & Commuter Services
+mx_com_iamsa_costaline,.json,8.3,Public Transit & Commuter Services
+mx_jetty_jetty,.json,10.09,Public Transit & Commuter Services
+mx_webfamous_mexico_cdmx_metro,.json,3.22,Public Transit & Commuter Services
+net_adhikary_mrtbuddy,.json,12.41,Public Transit & Commuter Services
+net_metro_taprider,.json,9.92,Public Transit & Commuter Services
+net_naonedbus,.json,10.02,Public Transit & Commuter Services
+net_openkochi_yatri,.json,7.56,Public Transit & Commuter Services
+net_orizinal_subway,.json,7.73,Public Transit & Commuter Services
+net_triphub_transport_athens,.json,10.88,Public Transit & Commuter Services
+nl_negentwee,.json,6.83,Public Transit & Commuter Services
+nl_ns_android_activity,.json,8.25,Public Transit & Commuter Services
+nz_govt_at_atmobile,.json,8.93,Public Transit & Commuter Services
+om_mwasalat_app,.json,9.04,Public Transit & Commuter Services
+org_actransit_actransitapp2,.json,11.15,Public Transit & Commuter Services
+org_android_actc,.json,8.19,Public Transit & Commuter Services
+org_baltimore_mta_mobiletickets,.json,11.31,Public Transit & Commuter Services
+org_cdta_iride,.json,4.46,Public Transit & Commuter Services
+org_chennaimetrorail_appv1,.json,10.26,Public Transit & Commuter Services
+org_cris_aikyam,.json,10.13,Public Transit & Commuter Services
+org_cris_kmmts,.json,8.29,Public Transit & Commuter Services
+org_greencommuter_android,.json,8.15,Public Transit & Commuter Services
+org_jfedor_tabliceprzystankowe,.json,10.58,Public Transit & Commuter Services
+org_los_angeles_ladot_mobiletickets,.json,11.31,Public Transit & Commuter Services
+org_mahametro_punemobileapp,.json,8.99,Public Transit & Commuter Services
+org_metrotransit_mt_mobiletickets,.json,7.62,Public Transit & Commuter Services
+org_northernrail_android,.json,6.99,Public Transit & Commuter Services
+org_paoloconte_treni_lite,.json,8.69,Public Transit & Commuter Services
+org_probusdev,.json,9.64,Public Transit & Commuter Services
+org_ridemetro_qticketing,.json,7.67,Public Transit & Commuter Services
+org_sdmts_pronto,.json,4.49,Public Transit & Commuter Services
+org_septa_android_app,.json,9.57,Public Transit & Commuter Services
+org_transhelp_bykerr,.json,8.31,Public Transit & Commuter Services
+org_trimet_mt_accounts,.json,11.97,Public Transit & Commuter Services
+org_valleymetro_app,.json,7.47,Public Transit & Commuter Services
+pk_pitb_punjab_masstransit_punjab_masstransit_authority,.json,6.92,Public Transit & Commuter Services
+pl_assecods_innompa_m2go,.json,8.67,Public Transit & Commuter Services
+pl_bartoszwesolowski_atmmetroplan,.json,11.96,Public Transit & Commuter Services
+pt_porto_autocarros,.json,11.41,Public Transit & Commuter Services
+quebec_artm_chrono,.json,9.5,Public Transit & Commuter Services
+rideonflex_montgomery,.json,4.16,Public Transit & Commuter Services
+ridewithvia_arlingtontexas,.json,4.16,Public Transit & Commuter Services
+ridewithvia_bjctajeffersoncounty,.json,4.16,Public Transit & Commuter Services
+ridewithvia_cab_cobblincparatrsansit,.json,4.17,Public Transit & Commuter Services
+ridewithvia_greaterrichmond,.json,4.16,Public Transit & Commuter Services
+ridewithvia_madla_middlesexcounty,.json,4.18,Public Transit & Commuter Services
+ridewithvia_matra_metrolinkmoline,.json,4.17,Public Transit & Commuter Services
+ridewithvia_metroflexseattle,.json,4.16,Public Transit & Commuter Services
+ridewithvia_mob_mogocfsamobile,.json,4.16,Public Transit & Commuter Services
+ridewithvia_neoridelittlerock,.json,4.16,Public Transit & Commuter Services
+ridewithvia_neoridesorta,.json,4.16,Public Transit & Commuter Services
+ridewithvia_pelivanpicktransportation,.json,4.18,Public Transit & Commuter Services
+ridewithvia_rgrtarochester,.json,4.16,Public Transit & Commuter Services
+ridewithvia_RMVOnDemand,.json,4.18,Public Transit & Commuter Services
+ridewithvia_tcrtf_tcrtavisalia,.json,4.17,Public Transit & Commuter Services
+ridewithvia_tcr_cityofporterville,.json,4.17,Public Transit & Commuter Services
+roman_kuleshov_wherestrimet,.json,8.97,Public Transit & Commuter Services
+ro_stbsa,.json,9.38,Public Transit & Commuter Services
+ru_bus62_SmartTransport,.json,11.12,Public Transit & Commuter Services
+ru_mosgorpass,.json,5.25,Public Transit & Commuter Services
+ru_mosmetro_metro,.json,5,Public Transit & Commuter Services
+ru_novacard_siticard,.json,7.81,Public Transit & Commuter Services
+ru_rzd_pass,.json,6.08,Public Transit & Commuter Services
+ru_yandex_metro,.json,5.71,Public Transit & Commuter Services
+sarasota_florida,.json,4.16,Public Transit & Commuter Services
+saultlake_uta,.json,4.16,Public Transit & Commuter Services
+se_sj_android,.json,10.13,Public Transit & Commuter Services
+sg_com_sbstransit_irisdroid,.json,10.13,Public Transit & Commuter Services
+sg_cotton_singabus,.json,11.34,Public Transit & Commuter Services
+sg_gov_lta_mytransportsg,.json,10.51,Public Transit & Commuter Services
+smart_detroit,.json,4.16,Public Transit & Commuter Services
+summit_utah,.json,4.15,Public Transit & Commuter Services
+teamdoppelganger_smarterbus,.json,4.62,Public Transit & Commuter Services
+teamDoppelGanger_SmarterSubway,.json,4.11,Public Transit & Commuter Services
+tfgm_bydiamond_co_uk,.json,10.29,Public Transit & Commuter Services
+tfigo_app,.json,11.41,Public Transit & Commuter Services
+transport_bus_tbilisi_ttc,.json,11.28,Public Transit & Commuter Services
+travel_ticketless_app_lothian,.json,6.32,Public Transit & Commuter Services
+tra_developers_argentina_transportepublicoargentina,.json,11.02,Public Transit & Commuter Services
+tw_com_trtc_is_androideng,.json,8.51,Public Transit & Commuter Services
+tyler_texas,.json,4.16,Public Transit & Commuter Services
+tz_busbora_agent_app,.json,11.16,Public Transit & Commuter Services
+ua_in_citybus_ukraine,.json,10.66,Public Transit & Commuter Services
+uk_co_mxdata_barcelonametro,.json,10.97,Public Transit & Commuter Services
+uk_co_mxdata_berlinsubway,.json,9.42,Public Transit & Commuter Services
+uk_co_mxdata_delhimetro,.json,10.62,Public Transit & Commuter Services
+uk_co_mxdata_mexicocitymetro,.json,10.62,Public Transit & Commuter Services
+uk_co_mxdata_munichmetro,.json,10.62,Public Transit & Commuter Services
+uk_co_mxdata_newyorksub,.json,3.14,Public Transit & Commuter Services
+uk_co_mxdata_parismetro,.json,9.79,Public Transit & Commuter Services
+uk_co_mxdata_seoulsubway,.json,10.62,Public Transit & Commuter Services
+uk_co_nationalrail_google,.json,8.2,Public Transit & Commuter Services
+uk_co_nebulalabs_nexusnextgeneration,.json,10.38,Public Transit & Commuter Services
+uk_co_transportforcornwall,.json,8,Public Transit & Commuter Services
+uk_gov_tfl_gotfl,.json,8.09,Public Transit & Commuter Services
+via2g_google,.json,4.16,Public Transit & Commuter Services
+viavan_shuttle,.json,4.16,Public Transit & Commuter Services
+wales_tfw_rail_app,.json,11.04,Public Transit & Commuter Services
+zipzone_trinity,.json,4.16,Public Transit & Commuter Services
+adex_taxi_libya_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+aegean_taxi_ride_app_mykonos_santorini_athens_greece_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+ae_com_yalla_go_dubai_client,.json,6.91,"Ride-hailing, Taxi & Carpooling"
+ae_gov_itc_driver,.json,10.91,"Ride-hailing, Taxi & Carpooling"
+al_speedtaxi_app,.json,8.03,"Ride-hailing, Taxi & Carpooling"
+apps_midriva_user,.json,9.62,"Ride-hailing, Taxi & Carpooling"
+app_baly_passenger,.json,6.4,"Ride-hailing, Taxi & Carpooling"
+app_marhaaba_rider,.json,12.07,"Ride-hailing, Taxi & Carpooling"
+app_production_delivermett,.json,4.44,"Ride-hailing, Taxi & Carpooling"
+at_austrosoft_t4me_MB_BerlinTZB,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+at_austrosoft_t4me_MB_BerlinTZBEU,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+at_austrosoft_t4me_MB_Wien31300,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+at_austrosoft_t4me_MB_Wien40100,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+au_com_aride_taxi_nana_glen_client,.json,7.44,"Ride-hailing, Taxi & Carpooling"
+au_com_moovl_app,.json,8.39,"Ride-hailing, Taxi & Carpooling"
+au_com_snapride_client,.json,10.07,"Ride-hailing, Taxi & Carpooling"
+au_com_snapride_driver,.json,11.47,"Ride-hailing, Taxi & Carpooling"
+avanti_ride_sharing_taxi_passenger,.json,8.44,"Ride-hailing, Taxi & Carpooling"
+avas_ride_taxi_maldives_passenger,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+basha_taxi_ride_kuwait_passenger,.json,8.1,"Ride-hailing, Taxi & Carpooling"
+br_com_devbase_trips,.json,10.47,"Ride-hailing, Taxi & Carpooling"
+br_com_drivernordeste_passenger_drivermachine,.json,11.81,"Ride-hailing, Taxi & Carpooling"
+br_com_easytaxi,.json,4.21,"Ride-hailing, Taxi & Carpooling"
+br_com_msdriver_passenger_drivermachine,.json,11.86,"Ride-hailing, Taxi & Carpooling"
+br_com_urbanonorte_passenger_drivermachine,.json,10.2,"Ride-hailing, Taxi & Carpooling"
+br_gov_rj_taxi_rio_passenger,.json,10.95,"Ride-hailing, Taxi & Carpooling"
+ca_skex_taxicoop5191,.json,6.6,"Ride-hailing, Taxi & Carpooling"
+ch_sofistar_mobalt,.json,9.83,"Ride-hailing, Taxi & Carpooling"
+com_adascab_app,.json,12.25,"Ride-hailing, Taxi & Carpooling"
+com_adleritech_app_liftago_passenger,.json,8.53,"Ride-hailing, Taxi & Carpooling"
+com_allocab_allocabpassenger,.json,8.53,"Ride-hailing, Taxi & Carpooling"
+com_allride_core,.json,3.49,"Ride-hailing, Taxi & Carpooling"
+com_andycarsgloucester_gloucester,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_angkas_customer,.json,10.64,"Ride-hailing, Taxi & Carpooling"
+com_angkas_drivernew,.json,10.14,"Ride-hailing, Taxi & Carpooling"
+com_anonymous_nasahrideui,.json,8.74,"Ride-hailing, Taxi & Carpooling"
+com_apcurium_MK_AlaskaCab,.json,10.24,"Ride-hailing, Taxi & Carpooling"
+com_apcurium_MK_KingCabAlaska,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_apcurium_MK_LacledeTaxi,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_apnisawari_customerApp,.json,8.48,"Ride-hailing, Taxi & Carpooling"
+com_appsalio_user,.json,11.36,"Ride-hailing, Taxi & Carpooling"
+com_app_bestride,.json,12.22,"Ride-hailing, Taxi & Carpooling"
+com_app_esyride,.json,11.49,"Ride-hailing, Taxi & Carpooling"
+com_app_localdrivertechinc,.json,7.94,"Ride-hailing, Taxi & Carpooling"
+com_app_sonikmobility,.json,9.16,"Ride-hailing, Taxi & Carpooling"
+com_app_xxrideuser,.json,8.79,"Ride-hailing, Taxi & Carpooling"
+com_areye_user,.json,11.11,"Ride-hailing, Taxi & Carpooling"
+com_ats_taxi,.json,10.41,"Ride-hailing, Taxi & Carpooling"
+com_autocab_AmmarCabs,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_autocab_checkercabs_calgary,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_abcabs_leicester,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_bangor_cabs,.json,8.97,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_citycabs2000_stoke,.json,9.08,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_moviltaxi_cartagena,.json,9.07,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_needacab_plymouth,.json,9.08,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_pinktaxi_serbia,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_taxipremium_argentina,.json,9,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_value_cabs,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_yellow333_bulgaria,.json,9.08,"Ride-hailing, Taxi & Carpooling"
+com_autocab_taxibooker_yellowcabs_swansea,.json,8.97,"Ride-hailing, Taxi & Carpooling"
+com_bellhop_app,.json,10.33,"Ride-hailing, Taxi & Carpooling"
+com_bidryde_customer,.json,7.57,"Ride-hailing, Taxi & Carpooling"
+com_bijliride,.json,8.33,"Ride-hailing, Taxi & Carpooling"
+com_bimride_taxi_rider,.json,5.65,"Ride-hailing, Taxi & Carpooling"
+com_binom_cammeo,.json,8.93,"Ride-hailing, Taxi & Carpooling"
+com_bitaksi_musteri,.json,7.65,"Ride-hailing, Taxi & Carpooling"
+com_blablalines,.json,8.59,"Ride-hailing, Taxi & Carpooling"
+com_blacklane_passenger,.json,8.06,"Ride-hailing, Taxi & Carpooling"
+com_blinetaxis_rotherham,.json,8.97,"Ride-hailing, Taxi & Carpooling"
+com_bluelionsolutions_mytaxicontrol,.json,3.74,"Ride-hailing, Taxi & Carpooling"
+com_bobrides_bobr,.json,10.51,"Ride-hailing, Taxi & Carpooling"
+com_bookingalexuser,.json,11.14,"Ride-hailing, Taxi & Carpooling"
+com_bookride_passenger,.json,7.56,"Ride-hailing, Taxi & Carpooling"
+com_bykea_pk,.json,6.36,"Ride-hailing, Taxi & Carpooling"
+com_cabby_customer,.json,8.84,"Ride-hailing, Taxi & Carpooling"
+com_cabe_provider,.json,6.44,"Ride-hailing, Taxi & Carpooling"
+com_cabify_driver,.json,6.15,"Ride-hailing, Taxi & Carpooling"
+com_cabify_rider,.json,4.21,"Ride-hailing, Taxi & Carpooling"
+com_cabonline_fixutaxi,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+com_cabonline_norgestaxi,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+com_cabonline_taxi020,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+com_cabonline_taxikurir,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+com_cabonline_umeataxi,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+com_cabs,.json,5.67,"Ride-hailing, Taxi & Carpooling"
+com_cabswale_cabswale,.json,9.58,"Ride-hailing, Taxi & Carpooling"
+com_cairnstaxis_cairns,.json,8.99,"Ride-hailing, Taxi & Carpooling"
+com_careem_adma,.json,4.44,"Ride-hailing, Taxi & Carpooling"
+com_carlift,.json,10.67,"Ride-hailing, Taxi & Carpooling"
+com_ccsi_taxiapp_rideyellow,.json,9.41,"Ride-hailing, Taxi & Carpooling"
+com_cipher_irideapp,.json,9.76,"Ride-hailing, Taxi & Carpooling"
+com_classride_classride,.json,11.19,"Ride-hailing, Taxi & Carpooling"
+com_codebase_boda_driver,.json,10.95,"Ride-hailing, Taxi & Carpooling"
+com_codebase_boda_passenger,.json,10.39,"Ride-hailing, Taxi & Carpooling"
+com_codigo_comfort,.json,7.52,"Ride-hailing, Taxi & Carpooling"
+com_comuto,.json,5.95,"Ride-hailing, Taxi & Carpooling"
+com_cordic_aerialabw,.json,9.01,"Ride-hailing, Taxi & Carpooling"
+com_cotech_taxislibres,.json,8.91,"Ride-hailing, Taxi & Carpooling"
+com_crocusoft_driver189,.json,10.32,"Ride-hailing, Taxi & Carpooling"
+com_crux_bphc_rideshare,.json,5.8,"Ride-hailing, Taxi & Carpooling"
+com_dacsee,.json,9.39,"Ride-hailing, Taxi & Carpooling"
+com_deltataxis_android_driver,.json,10.97,"Ride-hailing, Taxi & Carpooling"
+com_didiglobal_driver,.json,4.55,"Ride-hailing, Taxi & Carpooling"
+com_didiglobal_driver_au,.json,4.53,"Ride-hailing, Taxi & Carpooling"
+com_didiglobal_passenger,.json,4.77,"Ride-hailing, Taxi & Carpooling"
+com_digid_driver,.json,7.78,"Ride-hailing, Taxi & Carpooling"
+com_disha_quickride,.json,4.5,"Ride-hailing, Taxi & Carpooling"
+com_dispatchan2_user,.json,11.21,"Ride-hailing, Taxi & Carpooling"
+com_doraride_apps,.json,10.04,"Ride-hailing, Taxi & Carpooling"
+com_driveby_app,.json,5.51,"Ride-hailing, Taxi & Carpooling"
+com_drivee_taxi_rides,.json,8,"Ride-hailing, Taxi & Carpooling"
+com_dropahub_rider,.json,10.55,"Ride-hailing, Taxi & Carpooling"
+com_dropmetaxi_in,.json,1.55,"Ride-hailing, Taxi & Carpooling"
+com_drukride_customer,.json,9.37,"Ride-hailing, Taxi & Carpooling"
+com_easyhubglobal_rider,.json,9.13,"Ride-hailing, Taxi & Carpooling"
+com_ecabsmobileapplication,.json,8.04,"Ride-hailing, Taxi & Carpooling"
+com_edb_taxi_askerbaerumtaxi,.json,9.81,"Ride-hailing, Taxi & Carpooling"
+com_edb_taxi_bergentaxi,.json,9.84,"Ride-hailing, Taxi & Carpooling"
+com_edb_taxi_trondertaxi,.json,9.85,"Ride-hailing, Taxi & Carpooling"
+com_ega_taxi,.json,4.56,"Ride-hailing, Taxi & Carpooling"
+com_empedance_bluecab,.json,11.18,"Ride-hailing, Taxi & Carpooling"
+com_eTransport_LT_taxi1424,.json,8.29,"Ride-hailing, Taxi & Carpooling"
+com_faras_rider,.json,7.94,"Ride-hailing, Taxi & Carpooling"
+com_farecoopdriver_farecoopdriver,.json,6.79,"Ride-hailing, Taxi & Carpooling"
+com_fasten_rider,.json,6.14,"Ride-hailing, Taxi & Carpooling"
+com_fawry_pax,.json,5.79,"Ride-hailing, Taxi & Carpooling"
+com_fedotaxi_user,.json,5.44,"Ride-hailing, Taxi & Carpooling"
+com_feres_driver,.json,10.77,"Ride-hailing, Taxi & Carpooling"
+com_feres_user,.json,8.01,"Ride-hailing, Taxi & Carpooling"
+com_flytaxi_hktaxi,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+com_frotamiles_goamiles_user,.json,5.7,"Ride-hailing, Taxi & Carpooling"
+com_f_taxi_rider_app,.json,10.78,"Ride-hailing, Taxi & Carpooling"
+com_geckolab_eotaxi_passenger,.json,5.53,"Ride-hailing, Taxi & Carpooling"
+com_gettaxi_android,.json,5.5,"Ride-hailing, Taxi & Carpooling"
+com_gettaxi_dbx_android,.json,3.48,"Ride-hailing, Taxi & Carpooling"
+com_gettransfer,.json,8.14,"Ride-hailing, Taxi & Carpooling"
+com_globaleur_taxi,.json,10.2,"Ride-hailing, Taxi & Carpooling"
+com_goacab_tousif_consumerapp,.json,10.27,"Ride-hailing, Taxi & Carpooling"
+com_goarro_Arro,.json,3.38,"Ride-hailing, Taxi & Carpooling"
+com_goataxis_nisar_consumerapp,.json,9.77,"Ride-hailing, Taxi & Carpooling"
+com_gogreencabspassenger,.json,7.55,"Ride-hailing, Taxi & Carpooling"
+com_gojek_app,.json,5.62,"Ride-hailing, Taxi & Carpooling"
+com_gojomalaysia_pax,.json,5.8,"Ride-hailing, Taxi & Carpooling"
+com_gojo_driver,.json,5.72,"Ride-hailing, Taxi & Carpooling"
+com_gopinkcabs_customer,.json,5.55,"Ride-hailing, Taxi & Carpooling"
+com_gorapidtaxi,.json,11.18,"Ride-hailing, Taxi & Carpooling"
+com_gorapidtaxidriver,.json,9.74,"Ride-hailing, Taxi & Carpooling"
+com_goride_riderapp,.json,8.42,"Ride-hailing, Taxi & Carpooling"
+com_gozocabs_client,.json,8.03,"Ride-hailing, Taxi & Carpooling"
+com_go_rhino_client,.json,9.59,"Ride-hailing, Taxi & Carpooling"
+com_grabtaxi_driver2,.json,4.02,"Ride-hailing, Taxi & Carpooling"
+com_grabtaxi_passenger,.json,4.63,"Ride-hailing, Taxi & Carpooling"
+com_gsm_customer,.json,5.05,"Ride-hailing, Taxi & Carpooling"
+com_gsm_customer_gsm,.json,5.87,"Ride-hailing, Taxi & Carpooling"
+com_gtgrides_taxi_user,.json,7.86,"Ride-hailing, Taxi & Carpooling"
+com_haulmont_sherlock_mobile_client_smartcars,.json,6.69,"Ride-hailing, Taxi & Carpooling"
+com_haylaprider,.json,8.99,"Ride-hailing, Taxi & Carpooling"
+com_heetch,.json,5,"Ride-hailing, Taxi & Carpooling"
+com_heetch_driver,.json,5,"Ride-hailing, Taxi & Carpooling"
+com_herride_customer,.json,8.28,"Ride-hailing, Taxi & Carpooling"
+com_herride_driver,.json,9.62,"Ride-hailing, Taxi & Carpooling"
+com_hitchtechnologies_hitch,.json,5.94,"Ride-hailing, Taxi & Carpooling"
+com_holoholo_consumer,.json,10.34,"Ride-hailing, Taxi & Carpooling"
+com_ibgsoftware_scoop,.json,9.94,"Ride-hailing, Taxi & Carpooling"
+com_icabbi_allislandtransportation,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_icabbi_daddycabs,.json,10.37,"Ride-hailing, Taxi & Carpooling"
+com_icabbi_dcyellowcab,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_icabbi_driver_app,.json,7.06,"Ride-hailing, Taxi & Carpooling"
+com_icabbi_springfieldyellowcab,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_indiataxi_amit_consumerapp,.json,10.27,"Ride-hailing, Taxi & Carpooling"
+com_inride_driver,.json,8.39,"Ride-hailing, Taxi & Carpooling"
+com_insyssky_oraride,.json,11.29,"Ride-hailing, Taxi & Carpooling"
+com_intelartechnology_ongo,.json,12.18,"Ride-hailing, Taxi & Carpooling"
+com_interfacom_taxiclick,.json,11.97,"Ride-hailing, Taxi & Carpooling"
+com_intoura_rider,.json,10.07,"Ride-hailing, Taxi & Carpooling"
+com_iu_green_pool,.json,9.98,"Ride-hailing, Taxi & Carpooling"
+com_jaipurcabtaxi_amar_consumerapp,.json,10.27,"Ride-hailing, Taxi & Carpooling"
+com_jobtepi_app,.json,11,"Ride-hailing, Taxi & Carpooling"
+com_joinbuggy_driverapp,.json,4.12,"Ride-hailing, Taxi & Carpooling"
+com_joyride_rider,.json,6.54,"Ride-hailing, Taxi & Carpooling"
+com_jurny_driver,.json,4.83,"Ride-hailing, Taxi & Carpooling"
+com_kakaomobility_kride,.json,11.11,"Ride-hailing, Taxi & Carpooling"
+com_kakao_taxi,.json,4.51,"Ride-hailing, Taxi & Carpooling"
+com_karwatechnologies_karwataxi,.json,9.08,"Ride-hailing, Taxi & Carpooling"
+com_kh_super_android_driver,.json,9.97,"Ride-hailing, Taxi & Carpooling"
+com_kradac_azutaxi,.json,7.16,"Ride-hailing, Taxi & Carpooling"
+com_laba_user,.json,11.32,"Ride-hailing, Taxi & Carpooling"
+com_ladydriver_eg,.json,11.35,"Ride-hailing, Taxi & Carpooling"
+com_leadryde_userapp,.json,6.61,"Ride-hailing, Taxi & Carpooling"
+com_liftango,.json,7.54,"Ride-hailing, Taxi & Carpooling"
+com_liftango_walmart,.json,7.53,"Ride-hailing, Taxi & Carpooling"
+com_lifttravels_app,.json,7.95,"Ride-hailing, Taxi & Carpooling"
+com_lift_driverapp,.json,11.51,"Ride-hailing, Taxi & Carpooling"
+com_limolabs_edmonton,.json,9.07,"Ride-hailing, Taxi & Carpooling"
+com_limolabs_libertyyellow,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_linkupsc_user,.json,8.61,"Ride-hailing, Taxi & Carpooling"
+com_loca_passenger,.json,11.31,"Ride-hailing, Taxi & Carpooling"
+com_loopsystems_cabcompare,.json,11.41,"Ride-hailing, Taxi & Carpooling"
+com_Loop_app,.json,9.28,"Ride-hailing, Taxi & Carpooling"
+com_loyalsafar,.json,11.46,"Ride-hailing, Taxi & Carpooling"
+com_luxycustomer,.json,8.23,"Ride-hailing, Taxi & Carpooling"
+com_lyftindia_customer,.json,10.92,"Ride-hailing, Taxi & Carpooling"
+com_lyft_android_driver,.json,3.87,"Ride-hailing, Taxi & Carpooling"
+com_madmadgroup_godtaxi,.json,9.26,"Ride-hailing, Taxi & Carpooling"
+com_malansoft_ridehelper,.json,12.33,"Ride-hailing, Taxi & Carpooling"
+com_manja_hugoapp,.json,3.27,"Ride-hailing, Taxi & Carpooling"
+com_manja_kumpool,.json,6.2,"Ride-hailing, Taxi & Carpooling"
+com_maroonrides_maroonrides,.json,11.1,"Ride-hailing, Taxi & Carpooling"
+com_maxim_driver,.json,8.74,"Ride-hailing, Taxi & Carpooling"
+com_mazecabvtc_app,.json,11.44,"Ride-hailing, Taxi & Carpooling"
+com_mezorn_ubcab_ubcab_passanger_v2,.json,10.26,"Ride-hailing, Taxi & Carpooling"
+com_minfy_tsavaari,.json,10.62,"Ride-hailing, Taxi & Carpooling"
+com_mll_alyte,.json,10.84,"Ride-hailing, Taxi & Carpooling"
+com_mlubv_uber_az,.json,6.45,"Ride-hailing, Taxi & Carpooling"
+com_mm_mti_taxi,.json,10.05,"Ride-hailing, Taxi & Carpooling"
+com_mobility_citytaxi,.json,8.3,"Ride-hailing, Taxi & Carpooling"
+com_movesuperapp_driver,.json,8.95,"Ride-hailing, Taxi & Carpooling"
+com_movesuperapp_passenger,.json,6.95,"Ride-hailing, Taxi & Carpooling"
+com_movix_cliente,.json,11.07,"Ride-hailing, Taxi & Carpooling"
+com_mozio_android,.json,8.37,"Ride-hailing, Taxi & Carpooling"
+com_mrcab_app,.json,11.51,"Ride-hailing, Taxi & Carpooling"
+com_mrcab_customer,.json,11.49,"Ride-hailing, Taxi & Carpooling"
+com_mrhbaa_absher_driver,.json,10.55,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_driver,.json,6.92,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_driver_kayantaxi,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_driver_ridepassengeret,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_driver_tirhal,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger,.json,7.4,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_bto,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_kayantaxi,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_lefanm,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_ridepassengeret,.json,6.91,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_samtaxisaudi,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+com_multibrains_taxi_passenger_tirhal,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+com_mycab_driversapp,.json,4.38,"Ride-hailing, Taxi & Carpooling"
+com_myle_driver2,.json,6.32,"Ride-hailing, Taxi & Carpooling"
+com_myWhuushaja_Whuushajadriver,.json,9.92,"Ride-hailing, Taxi & Carpooling"
+com_NativeTech_rehla,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+com_nerddevelopments_taxidriver_orderapp,.json,9.57,"Ride-hailing, Taxi & Carpooling"
+com_newlooktechnologies_farewell,.json,9.71,"Ride-hailing, Taxi & Carpooling"
+com_nextridecustomer,.json,11.23,"Ride-hailing, Taxi & Carpooling"
+com_nivaata_cocorides,.json,11.32,"Ride-hailing, Taxi & Carpooling"
+com_novocabs_user,.json,4.59,"Ride-hailing, Taxi & Carpooling"
+com_ober,.json,5.96,"Ride-hailing, Taxi & Carpooling"
+com_obhai,.json,8.37,"Ride-hailing, Taxi & Carpooling"
+com_obr_passenger,.json,5.8,"Ride-hailing, Taxi & Carpooling"
+com_ohm_user,.json,8.6,"Ride-hailing, Taxi & Carpooling"
+com_olacabs_customer,.json,4.23,"Ride-hailing, Taxi & Carpooling"
+com_olacabs_oladriver,.json,3.46,"Ride-hailing, Taxi & Carpooling"
+com_omega_taxi,.json,8.81,"Ride-hailing, Taxi & Carpooling"
+com_oncabs_rider,.json,11.87,"Ride-hailing, Taxi & Carpooling"
+com_onewaycab,.json,8.8,"Ride-hailing, Taxi & Carpooling"
+com_oneway_driver,.json,6.52,"Ride-hailing, Taxi & Carpooling"
+com_orangebytetech_cab_customer,.json,7.98,"Ride-hailing, Taxi & Carpooling"
+com_otaxi_rider,.json,10.79,"Ride-hailing, Taxi & Carpooling"
+com_palvelut020202_taksi02,.json,10.61,"Ride-hailing, Taxi & Carpooling"
+com_passapptaxis_passpayapp,.json,9.31,"Ride-hailing, Taxi & Carpooling"
+com_pathao_driver,.json,6.64,"Ride-hailing, Taxi & Carpooling"
+com_pathao_user,.json,4.75,"Ride-hailing, Taxi & Carpooling"
+com_PetraRide_User,.json,4.5,"Ride-hailing, Taxi & Carpooling"
+com_pickme_driver_byod,.json,9.38,"Ride-hailing, Taxi & Carpooling"
+com_pickme_passenger,.json,8.32,"Ride-hailing, Taxi & Carpooling"
+com_pickup_taxsee,.json,8.83,"Ride-hailing, Taxi & Carpooling"
+com_pinkdriver_passenger,.json,9.66,"Ride-hailing, Taxi & Carpooling"
+com_qruz,.json,6.6,"Ride-hailing, Taxi & Carpooling"
+com_Rabbit_rabbitApp,.json,9.64,"Ride-hailing, Taxi & Carpooling"
+com_raftarrides_com,.json,10.98,"Ride-hailing, Taxi & Carpooling"
+com_rapido_passenger,.json,8.22,"Ride-hailing, Taxi & Carpooling"
+com_rapido_rider,.json,5.23,"Ride-hailing, Taxi & Carpooling"
+com_rapidride_customer,.json,4.15,"Ride-hailing, Taxi & Carpooling"
+com_revoride_driver,.json,8.62,"Ride-hailing, Taxi & Carpooling"
+com_revoride_rider,.json,9.76,"Ride-hailing, Taxi & Carpooling"
+com_ridealto,.json,8.17,"Ride-hailing, Taxi & Carpooling"
+com_rideeapp,.json,8.2,"Ride-hailing, Taxi & Carpooling"
+com_ridekaro_user,.json,10.97,"Ride-hailing, Taxi & Carpooling"
+com_riderove_app,.json,5.31,"Ride-hailing, Taxi & Carpooling"
+com_ridery,.json,7.19,"Ride-hailing, Taxi & Carpooling"
+com_ridery_conductores,.json,7.08,"Ride-hailing, Taxi & Carpooling"
+com_rider_hire_me,.json,7.98,"Ride-hailing, Taxi & Carpooling"
+com_rider_taxi,.json,10.4,"Ride-hailing, Taxi & Carpooling"
+com_rides2u_rides2u,.json,10.88,"Ride-hailing, Taxi & Carpooling"
+com_rideshark_gobyride,.json,12.23,"Ride-hailing, Taxi & Carpooling"
+com_rideslo_driver,.json,9.5,"Ride-hailing, Taxi & Carpooling"
+com_ridetechnologies_driver,.json,10.58,"Ride-hailing, Taxi & Carpooling"
+com_ridetechnologies_rider,.json,10.08,"Ride-hailing, Taxi & Carpooling"
+com_ride_mate,.json,11.15,"Ride-hailing, Taxi & Carpooling"
+com_rightcab_eighttwentycabs,.json,7.06,"Ride-hailing, Taxi & Carpooling"
+com_riide_deltataxis,.json,10.96,"Ride-hailing, Taxi & Carpooling"
+com_rocketflyer_wowcarz,.json,9.94,"Ride-hailing, Taxi & Carpooling"
+com_royaleagles_app_rider,.json,9.83,"Ride-hailing, Taxi & Carpooling"
+com_rydbrasil_passageiro,.json,7.97,"Ride-hailing, Taxi & Carpooling"
+com_rydesharing_ryde,.json,5.15,"Ride-hailing, Taxi & Carpooling"
+com_rydesharing_rydedriver,.json,7.46,"Ride-hailing, Taxi & Carpooling"
+com_ryde_android,.json,6.8,"Ride-hailing, Taxi & Carpooling"
+com_ryde_mobility_passenger,.json,8.33,"Ride-hailing, Taxi & Carpooling"
+com_safeboda_passenger,.json,5.7,"Ride-hailing, Taxi & Carpooling"
+com_saferideapp_app,.json,9.77,"Ride-hailing, Taxi & Carpooling"
+com_sahal_user,.json,11.7,"Ride-hailing, Taxi & Carpooling"
+com_sajilo_user,.json,10.01,"Ride-hailing, Taxi & Carpooling"
+com_sat_passenger,.json,11.17,"Ride-hailing, Taxi & Carpooling"
+com_sdrs_driver,.json,11.32,"Ride-hailing, Taxi & Carpooling"
+com_sdu_didi_psnger,.json,4.49,"Ride-hailing, Taxi & Carpooling"
+com_seatech_bluebird,.json,4.74,"Ride-hailing, Taxi & Carpooling"
+com_seattleyellowcab_passengerapp,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+com_shareridecustomer,.json,9.66,"Ride-hailing, Taxi & Carpooling"
+com_shift_chauffeur_driver,.json,9.05,"Ride-hailing, Taxi & Carpooling"
+com_simpliride_customer,.json,12.31,"Ride-hailing, Taxi & Carpooling"
+com_skylinecoderz_ridehailing,.json,10.97,"Ride-hailing, Taxi & Carpooling"
+com_smartmovetaxis_smarthailapp_portdouglastaxis,.json,6.78,"Ride-hailing, Taxi & Carpooling"
+com_smkride_user,.json,12.07,"Ride-hailing, Taxi & Carpooling"
+com_snape,.json,4.11,"Ride-hailing, Taxi & Carpooling"
+com_sogral_taxisur,.json,10.7,"Ride-hailing, Taxi & Carpooling"
+com_stpl_fasttrackbooking1,.json,6.11,"Ride-hailing, Taxi & Carpooling"
+com_swaggyinfolabs_driverapp,.json,8.03,"Ride-hailing, Taxi & Carpooling"
+com_sws_sathicab_app,.json,12.45,"Ride-hailing, Taxi & Carpooling"
+com_sws_sathicab_driver_app,.json,12.44,"Ride-hailing, Taxi & Carpooling"
+com_syriago_rider,.json,10.55,"Ride-hailing, Taxi & Carpooling"
+com_taksee_uma,.json,8.38,"Ride-hailing, Taxi & Carpooling"
+com_takyktilsimaty_ynamlytaxi,.json,10.2,"Ride-hailing, Taxi & Carpooling"
+com_talex_shift,.json,10.24,"Ride-hailing, Taxi & Carpooling"
+com_tapngogh_goride,.json,11.74,"Ride-hailing, Taxi & Carpooling"
+com_tasleem_taxi,.json,5.09,"Ride-hailing, Taxi & Carpooling"
+com_taxa4x35_taxabooking,.json,9.04,"Ride-hailing, Taxi & Carpooling"
+com_taxicaller_AirCabTaxi_app,.json,8.17,"Ride-hailing, Taxi & Carpooling"
+com_taxicaller_CanadianRideShareLtd_app,.json,8.18,"Ride-hailing, Taxi & Carpooling"
+com_taxicaller_dispatch,.json,4.54,"Ride-hailing, Taxi & Carpooling"
+com_taxicaller_IC_Cab_app,.json,8.17,"Ride-hailing, Taxi & Carpooling"
+com_taxicar,.json,1.89,"Ride-hailing, Taxi & Carpooling"
+com_taxiecologic_app,.json,8.76,"Ride-hailing, Taxi & Carpooling"
+com_taxif_driver,.json,6.92,"Ride-hailing, Taxi & Carpooling"
+com_taxif_passenger,.json,6.91,"Ride-hailing, Taxi & Carpooling"
+com_taxigo_ee,.json,9.59,"Ride-hailing, Taxi & Carpooling"
+com_taxigr_customer,.json,8.04,"Ride-hailing, Taxi & Carpooling"
+com_taxigr_driver,.json,8.77,"Ride-hailing, Taxi & Carpooling"
+com_taximandu_user,.json,10.53,"Ride-hailing, Taxi & Carpooling"
+com_taxime_client,.json,8.24,"Ride-hailing, Taxi & Carpooling"
+com_taxioffline_driver,.json,12.06,"Ride-hailing, Taxi & Carpooling"
+com_taxipoehali,.json,8.85,"Ride-hailing, Taxi & Carpooling"
+com_taxis99,.json,4.88,"Ride-hailing, Taxi & Carpooling"
+com_taxiua_app,.json,11.42,"Ride-hailing, Taxi & Carpooling"
+com_taxiye,.json,12.11,"Ride-hailing, Taxi & Carpooling"
+com_taxi_yetuuser,.json,6.43,"Ride-hailing, Taxi & Carpooling"
+com_taxsee_driver,.json,7.11,"Ride-hailing, Taxi & Carpooling"
+com_taxsee_taxsee,.json,8.86,"Ride-hailing, Taxi & Carpooling"
+com_taxsee_zakaz,.json,8.85,"Ride-hailing, Taxi & Carpooling"
+com_TaxyMatch_TaxyMatch2,.json,10.02,"Ride-hailing, Taxi & Carpooling"
+com_techi_chikucab,.json,11.16,"Ride-hailing, Taxi & Carpooling"
+com_thefreeride_rider,.json,10.29,"Ride-hailing, Taxi & Carpooling"
+com_tiskel_tma_lodzgreencab2,.json,9.03,"Ride-hailing, Taxi & Carpooling"
+com_tl_client,.json,12.23,"Ride-hailing, Taxi & Carpooling"
+com_tocaan_driver,.json,7.36,"Ride-hailing, Taxi & Carpooling"
+com_tocaan_driver_captain_app,.json,7.61,"Ride-hailing, Taxi & Carpooling"
+com_trippuser,.json,11.88,"Ride-hailing, Taxi & Carpooling"
+com_trip_user,.json,10.15,"Ride-hailing, Taxi & Carpooling"
+com_tutaxiambato_user,.json,5.56,"Ride-hailing, Taxi & Carpooling"
+com_ubercab,.json,4.18,"Ride-hailing, Taxi & Carpooling"
+com_ubercab_driver,.json,4.37,"Ride-hailing, Taxi & Carpooling"
+com_ubercab_uberlite,.json,4.09,"Ride-hailing, Taxi & Carpooling"
+com_ucars_driverapp,.json,5.81,"Ride-hailing, Taxi & Carpooling"
+com_uznewmax_mytaxi,.json,5.36,"Ride-hailing, Taxi & Carpooling"
+com_uznewmax_mytaxidriver,.json,8.06,"Ride-hailing, Taxi & Carpooling"
+com_veezu_app,.json,9.38,"Ride-hailing, Taxi & Carpooling"
+com_veloridecustomerapp,.json,10.62,"Ride-hailing, Taxi & Carpooling"
+com_verifone_curb_driver,.json,6.67,"Ride-hailing, Taxi & Carpooling"
+com_vihail_riderapp,.json,11.87,"Ride-hailing, Taxi & Carpooling"
+com_vinasuntaxi_clientapp,.json,7.52,"Ride-hailing, Taxi & Carpooling"
+com_virtualmaze_prcustomer,.json,7.63,"Ride-hailing, Taxi & Carpooling"
+com_vlue_driverapp,.json,4.02,"Ride-hailing, Taxi & Carpooling"
+com_vlue_riderapp,.json,4.05,"Ride-hailing, Taxi & Carpooling"
+com_vms_customer,.json,8.04,"Ride-hailing, Taxi & Carpooling"
+com_vrapon_rider_app,.json,11.24,"Ride-hailing, Taxi & Carpooling"
+com_vtctaxi_vtctaxi,.json,9.07,"Ride-hailing, Taxi & Carpooling"
+com_vwaytaxi_elite,.json,11.26,"Ride-hailing, Taxi & Carpooling"
+com_waymo_carapp,.json,7.93,"Ride-hailing, Taxi & Carpooling"
+com_wridz_app,.json,10.58,"Ride-hailing, Taxi & Carpooling"
+com_xpressride_xpressriderapp,.json,9.82,"Ride-hailing, Taxi & Carpooling"
+com_xpress_everydayapp,.json,7,"Ride-hailing, Taxi & Carpooling"
+com_xsphere_fary_taxi_driver,.json,11.42,"Ride-hailing, Taxi & Carpooling"
+com_xsphere_fary_taxi_enduser,.json,11.1,"Ride-hailing, Taxi & Carpooling"
+com_yandex_yango,.json,5.01,"Ride-hailing, Taxi & Carpooling"
+com_yango_driver,.json,3.87,"Ride-hailing, Taxi & Carpooling"
+com_yango_driver_beta,.json,3.86,"Ride-hailing, Taxi & Carpooling"
+com_yango_lite,.json,10.77,"Ride-hailing, Taxi & Carpooling"
+com_yatechnologies_yassir_rider,.json,4.16,"Ride-hailing, Taxi & Carpooling"
+com_yazam_empower_driver,.json,9.61,"Ride-hailing, Taxi & Carpooling"
+com_yazam_empower_passenger,.json,9.12,"Ride-hailing, Taxi & Carpooling"
+com_yellowcabdesmoines_passengerapp,.json,10.69,"Ride-hailing, Taxi & Carpooling"
+com_yourtaxi_Riderlive,.json,5.51,"Ride-hailing, Taxi & Carpooling"
+com_yo_hailing,.json,10.89,"Ride-hailing, Taxi & Carpooling"
+com_yummyrides,.json,4.2,"Ride-hailing, Taxi & Carpooling"
+com_zed_customer,.json,7.18,"Ride-hailing, Taxi & Carpooling"
+com_zencabs_passanger,.json,7.43,"Ride-hailing, Taxi & Carpooling"
+com_zetaton_tekram_customer,.json,9.22,"Ride-hailing, Taxi & Carpooling"
+com_zoomride_driver,.json,6.49,"Ride-hailing, Taxi & Carpooling"
+com_zoox_android_ride,.json,9,"Ride-hailing, Taxi & Carpooling"
+com_ztrip,.json,8.89,"Ride-hailing, Taxi & Carpooling"
+com_zupicabs_userapp,.json,10.61,"Ride-hailing, Taxi & Carpooling"
+co_apnacab_driver,.json,8.26,"Ride-hailing, Taxi & Carpooling"
+co_eurekadigital_trymyridemobility,.json,8.52,"Ride-hailing, Taxi & Carpooling"
+co_gentedetaxi_taxindividual_app,.json,9.18,"Ride-hailing, Taxi & Carpooling"
+co_hopon_driver,.json,10.68,"Ride-hailing, Taxi & Carpooling"
+co_safarishare_app,.json,11.61,"Ride-hailing, Taxi & Carpooling"
+co_sride,.json,8.86,"Ride-hailing, Taxi & Carpooling"
+cy_com_cabcy_cyprus_passenger,.json,6.91,"Ride-hailing, Taxi & Carpooling"
+dbx_taiwantaxi,.json,3.39,"Ride-hailing, Taxi & Carpooling"
+dcs_taxi_satelitalbeta,.json,9.68,"Ride-hailing, Taxi & Carpooling"
+digital_dispatch_mobilebooker_RadioCabPortland,.json,11.95,"Ride-hailing, Taxi & Carpooling"
+digital_dispatch_mobilebooker_ShoreCabNJ,.json,11.95,"Ride-hailing, Taxi & Carpooling"
+dk_bnr_taxifix,.json,9.9,"Ride-hailing, Taxi & Carpooling"
+dk_dantaxi_app,.json,6.68,"Ride-hailing, Taxi & Carpooling"
+drift_armenia,.json,10.28,"Ride-hailing, Taxi & Carpooling"
+drift_armenia_driver,.json,10.4,"Ride-hailing, Taxi & Carpooling"
+driver3040_driver,.json,4.29,"Ride-hailing, Taxi & Carpooling"
+dt_resbooking_ata,.json,9.82,"Ride-hailing, Taxi & Carpooling"
+edst_taxi,.json,4.64,"Ride-hailing, Taxi & Carpooling"
+ee_hopp_client,.json,5.96,"Ride-hailing, Taxi & Carpooling"
+ee_hopp_driver,.json,4.84,"Ride-hailing, Taxi & Carpooling"
+ee_mtakso_client,.json,5.96,"Ride-hailing, Taxi & Carpooling"
+ee_mtakso_driver,.json,4.84,"Ride-hailing, Taxi & Carpooling"
+eride_taxi_passenger,.json,7.99,"Ride-hailing, Taxi & Carpooling"
+eryde_passenger,.json,8.4,"Ride-hailing, Taxi & Carpooling"
+es_com_yellow_taxi_barcelona_pasajero,.json,6.9,"Ride-hailing, Taxi & Carpooling"
+es_sooft_pidetaxi,.json,11.9,"Ride-hailing, Taxi & Carpooling"
+eu_go2to_app,.json,12.25,"Ride-hailing, Taxi & Carpooling"
+fr_taxisg7_grandpublic,.json,7.47,"Ride-hailing, Taxi & Carpooling"
+gaadibooking_com_user,.json,9.17,"Ride-hailing, Taxi & Carpooling"
+go_driver_rd,.json,11.92,"Ride-hailing, Taxi & Carpooling"
+gr_iqs_taxi_plon,.json,5.73,"Ride-hailing, Taxi & Carpooling"
+heya_ride_lebanon_taxi_passenger,.json,8.01,"Ride-hailing, Taxi & Carpooling"
+id_bluebird_driver,.json,7.66,"Ride-hailing, Taxi & Carpooling"
+in_boomcabs,.json,10.03,"Ride-hailing, Taxi & Carpooling"
+in_juspay_jatrisaathi,.json,4.29,"Ride-hailing, Taxi & Carpooling"
+in_juspay_nammayatri,.json,3.75,"Ride-hailing, Taxi & Carpooling"
+in_juspay_nammayatripartner,.json,4.1,"Ride-hailing, Taxi & Carpooling"
+in_mobility_bharatTaxi,.json,3.74,"Ride-hailing, Taxi & Carpooling"
+in_mobility_manayatri,.json,7.55,"Ride-hailing, Taxi & Carpooling"
+in_taxida_customer,.json,11.58,"Ride-hailing, Taxi & Carpooling"
+io_citya_passenger,.json,9.84,"Ride-hailing, Taxi & Carpooling"
+io_mvlchain_coop,.json,3.76,"Ride-hailing, Taxi & Carpooling"
+io_mvlchain_coop_driver,.json,3.49,"Ride-hailing, Taxi & Carpooling"
+io_mvlchain_tada,.json,3.82,"Ride-hailing, Taxi & Carpooling"
+io_mvlchain_tada_driver,.json,3.49,"Ride-hailing, Taxi & Carpooling"
+ir_taxsee_driver,.json,7.11,"Ride-hailing, Taxi & Carpooling"
+island_go_rideshare_carpool_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+isla_ride_app,.json,8.67,"Ride-hailing, Taxi & Carpooling"
+it_trisolutions_taxibo,.json,8.3,"Ride-hailing, Taxi & Carpooling"
+it_ud_microtek_AppTaxi,.json,10.31,"Ride-hailing, Taxi & Carpooling"
+it_ud_microtek_InTaxi,.json,9.77,"Ride-hailing, Taxi & Carpooling"
+it_ud_microtek_ITTaxi,.json,6.1,"Ride-hailing, Taxi & Carpooling"
+it_ud_microtek_taximove,.json,8.77,"Ride-hailing, Taxi & Carpooling"
+jp_sride_userapp,.json,7.38,"Ride-hailing, Taxi & Carpooling"
+kh_com_passapp_passenger,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+kr_co_vcnc_tada,.json,9.36,"Ride-hailing, Taxi & Carpooling"
+kwik_rides_zambia_taxi_passenger,.json,8.1,"Ride-hailing, Taxi & Carpooling"
+kz_nidge_tez_taxi_tez_driver,.json,9.67,"Ride-hailing, Taxi & Carpooling"
+kz_nidge_tez_taxi_tez_taxi,.json,9.97,"Ride-hailing, Taxi & Carpooling"
+kz_taksiregion_client,.json,10.07,"Ride-hailing, Taxi & Carpooling"
+kz_taksiregion_driver,.json,8.88,"Ride-hailing, Taxi & Carpooling"
+ladycab_taxi_ireland_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+leykos_pirgos_taxiThessalonikiClient,.json,11.18,"Ride-hailing, Taxi & Carpooling"
+lk_bhasha_helago_passenger,.json,10.84,"Ride-hailing, Taxi & Carpooling"
+lk_cango_taxirider,.json,12.32,"Ride-hailing, Taxi & Carpooling"
+lt_mediapark_rideshare,.json,8.38,"Ride-hailing, Taxi & Carpooling"
+macao_taxi_passager,.json,9.54,"Ride-hailing, Taxi & Carpooling"
+maxride_taxi_transport_bajaj_passenger,.json,4.45,"Ride-hailing, Taxi & Carpooling"
+md_letz_client,.json,6.33,"Ride-hailing, Taxi & Carpooling"
+me_com_easytaxi,.json,8.05,"Ride-hailing, Taxi & Carpooling"
+me_com_easytaxista,.json,6.46,"Ride-hailing, Taxi & Carpooling"
+me_lyft_android,.json,4.18,"Ride-hailing, Taxi & Carpooling"
+ml_online_passenger,.json,9.73,"Ride-hailing, Taxi & Carpooling"
+mobybulgaria_taxi_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+mx_eiby_eibyusuario,.json,8.41,"Ride-hailing, Taxi & Carpooling"
+net_gefos_deintaxideutschland,.json,9.05,"Ride-hailing, Taxi & Carpooling"
+net_gsm_driver_app,.json,5.57,"Ride-hailing, Taxi & Carpooling"
+nippy_app,.json,8.66,"Ride-hailing, Taxi & Carpooling"
+no_itfas_taxi02000,.json,9.86,"Ride-hailing, Taxi & Carpooling"
+org_sleepnova_android_taxi,.json,4.76,"Ride-hailing, Taxi & Carpooling"
+org_taxilt,.json,9.73,"Ride-hailing, Taxi & Carpooling"
+osacky_ridemeter,.json,5.73,"Ride-hailing, Taxi & Carpooling"
+pickandride_rider,.json,5.98,"Ride-hailing, Taxi & Carpooling"
+pickmeup_lesotho_maseru_taxi_cab_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+pl_opst_jagab,.json,10.96,"Ride-hailing, Taxi & Carpooling"
+pl_taxi800400400,.json,11.16,"Ride-hailing, Taxi & Carpooling"
+production_allridi_customer,.json,8.07,"Ride-hailing, Taxi & Carpooling"
+production_hum_customer,.json,4.6,"Ride-hailing, Taxi & Carpooling"
+production_hum_driver,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+production_rydecust_customer,.json,9.23,"Ride-hailing, Taxi & Carpooling"
+production_togopool_carpool,.json,4.23,"Ride-hailing, Taxi & Carpooling"
+production_ttrides_customer,.json,5.48,"Ride-hailing, Taxi & Carpooling"
+production_ttrides_driver,.json,6.32,"Ride-hailing, Taxi & Carpooling"
+production_zofeur_driver,.json,8.48,"Ride-hailing, Taxi & Carpooling"
+product_clicklabs_jugnoo,.json,4.45,"Ride-hailing, Taxi & Carpooling"
+product_clicklabs_jugnoo_driver,.json,5.78,"Ride-hailing, Taxi & Carpooling"
+product_customer_aalacabs,.json,4.39,"Ride-hailing, Taxi & Carpooling"
+product_customer_hillcab,.json,4.6,"Ride-hailing, Taxi & Carpooling"
+product_customer_myride,.json,4.6,"Ride-hailing, Taxi & Carpooling"
+product_customer_startrip,.json,4.39,"Ride-hailing, Taxi & Carpooling"
+product_driver_aalacabs,.json,5.74,"Ride-hailing, Taxi & Carpooling"
+product_driver_dhoomcab,.json,5.58,"Ride-hailing, Taxi & Carpooling"
+product_driver_tapp,.json,6.3,"Ride-hailing, Taxi & Carpooling"
+pro_taxsee_foreign,.json,7.12,"Ride-hailing, Taxi & Carpooling"
+pt_geolink_taxilinkclient,.json,7.77,"Ride-hailing, Taxi & Carpooling"
+reviro_taxi_rider,.json,8.25,"Ride-hailing, Taxi & Carpooling"
+rideatom_live,.json,8.68,"Ride-hailing, Taxi & Carpooling"
+rideatom_service_live,.json,11.31,"Ride-hailing, Taxi & Carpooling"
+rideatom_taxi,.json,11.8,"Ride-hailing, Taxi & Carpooling"
+ride_app,.json,8.68,"Ride-hailing, Taxi & Carpooling"
+ride_local_rideshare_delivery_client,.json,8,"Ride-hailing, Taxi & Carpooling"
+rovo_app_client,.json,10.42,"Ride-hailing, Taxi & Carpooling"
+ro_meridiantaxi_client,.json,6.4,"Ride-hailing, Taxi & Carpooling"
+ro_mobiessence_android_clevertaxi_speedtaxi,.json,9.84,"Ride-hailing, Taxi & Carpooling"
+ro_startaxi_android_client,.json,7.88,"Ride-hailing, Taxi & Carpooling"
+ru_taximaster_tmtaxicaller_id1865,.json,9.25,"Ride-hailing, Taxi & Carpooling"
+ru_taximaster_tmtaxicaller_id2847,.json,9.72,"Ride-hailing, Taxi & Carpooling"
+ru_taximaster_tmtaxicaller_id2930,.json,9.48,"Ride-hailing, Taxi & Carpooling"
+ru_taxi_id3116,.json,6.94,"Ride-hailing, Taxi & Carpooling"
+ru_tmdriver_new,.json,7.05,"Ride-hailing, Taxi & Carpooling"
+ru_yandex_taxi,.json,4.96,"Ride-hailing, Taxi & Carpooling"
+ru_yandex_uber,.json,7.81,"Ride-hailing, Taxi & Carpooling"
+ru_yandex_vezet,.json,10.77,"Ride-hailing, Taxi & Carpooling"
+sa_taxa_captain,.json,10.12,"Ride-hailing, Taxi & Carpooling"
+sinet_startup_inDriver,.json,4.22,"Ride-hailing, Taxi & Carpooling"
+ssd_com_shilu_ana_juba_passenger,.json,6.91,"Ride-hailing, Taxi & Carpooling"
+stroll_guam_customer,.json,5.8,"Ride-hailing, Taxi & Carpooling"
+surinam_taxi,.json,5.65,"Ride-hailing, Taxi & Carpooling"
+taximaster_tmtaxicaller_id3101,.json,9.48,"Ride-hailing, Taxi & Carpooling"
+taximaster_tmtaxicaller_id3524,.json,9.3,"Ride-hailing, Taxi & Carpooling"
+taxi_android_client,.json,4.82,"Ride-hailing, Taxi & Carpooling"
+taxi_android_driver,.json,3.34,"Ride-hailing, Taxi & Carpooling"
+taxi_id3101,.json,7.05,"Ride-hailing, Taxi & Carpooling"
+taxi_u_client,.json,12.11,"Ride-hailing, Taxi & Carpooling"
+tech_ridenow_app,.json,11.55,"Ride-hailing, Taxi & Carpooling"
+transad_abudhabi_taxi,.json,7.6,"Ride-hailing, Taxi & Carpooling"
+transport2go_taxi_south_africa_passenger,.json,8.1,"Ride-hailing, Taxi & Carpooling"
+tr_livedriver_client,.json,12.09,"Ride-hailing, Taxi & Carpooling"
+tr_livedriver_driver,.json,12.2,"Ride-hailing, Taxi & Carpooling"
+tr_ridecostarica_client,.json,12.09,"Ride-hailing, Taxi & Carpooling"
+ua_com_mobilauto_driver,.json,10.55,"Ride-hailing, Taxi & Carpooling"
+ua_com_ontaxi_client,.json,4.86,"Ride-hailing, Taxi & Carpooling"
+ua_com_ontaxi_driver,.json,3.55,"Ride-hailing, Taxi & Carpooling"
+ua_com_ontaxi_drivernew,.json,7.27,"Ride-hailing, Taxi & Carpooling"
+ua_com_uklontaxi,.json,4.82,"Ride-hailing, Taxi & Carpooling"
+ua_com_uklon_uklondriver,.json,7.12,"Ride-hailing, Taxi & Carpooling"
+uk_co_taxiworld_haildroid,.json,7.63,"Ride-hailing, Taxi & Carpooling"
+uk_gov_nottinghamcity_ride,.json,8.55,"Ride-hailing, Taxi & Carpooling"
+uk_riide,.json,6.69,"Ride-hailing, Taxi & Carpooling"
+uk_riide_meneva,.json,10.96,"Ride-hailing, Taxi & Carpooling"
+umd_mexico_taxi_passenger,.json,8.08,"Ride-hailing, Taxi & Carpooling"
+unkago_taxi_zambia_passenger,.json,8,"Ride-hailing, Taxi & Carpooling"
+uz_royaltaxi_driver,.json,6.69,"Ride-hailing, Taxi & Carpooling"
+uz_royal_taxi,.json,11.17,"Ride-hailing, Taxi & Carpooling"
+uz_udevs_rizo_driver_mobile,.json,11.66,"Ride-hailing, Taxi & Carpooling"
+uz_unical_driverpro_driver,.json,8.85,"Ride-hailing, Taxi & Carpooling"
+uz_unical_misstaxi_user,.json,9.08,"Ride-hailing, Taxi & Carpooling"
+uz_wildberries_taxi_client,.json,8.24,"Ride-hailing, Taxi & Carpooling"
+valdosta_rider,.json,4.16,"Ride-hailing, Taxi & Carpooling"
+vcab_taxi_ride_passenger,.json,8.14,"Ride-hailing, Taxi & Carpooling"
+via_driver,.json,7.18,"Ride-hailing, Taxi & Carpooling"
+weafrica_ride,.json,8.1,"Ride-hailing, Taxi & Carpooling"
+xyz_be_driver,.json,4.06,"Ride-hailing, Taxi & Carpooling"
+zmb_ulendo_partner,.json,6.82,"Ride-hailing, Taxi & Carpooling"
+com_apolloscooters,.json,8.33,Vehicle Companion & Driving
+com_applecarplayforandroid_carstream_mirrorlink_app,.json,11.44,Vehicle Companion & Driving
+com_athermobileapp,.json,7.28,Vehicle Companion & Driving
+com_carconnectn9_neappp,.json,9.46,Vehicle Companion & Driving
+com_carlock_protectus,.json,9.95,Vehicle Companion & Driving
+com_carplay_ads,.json,10.56,Vehicle Companion & Driving
+com_carplay_car_connect_smartmirror_carplay,.json,11.43,Vehicle Companion & Driving
+com_carplay_dashboard,.json,11.17,Vehicle Companion & Driving
+com_car_dashboard_auto_radio,.json,10.85,Vehicle Companion & Driving
+com_car_dashboard_play_car_sync_auto_mirror_link,.json,10.9,Vehicle Companion & Driving
+com_cooldev_carplay_castcar,.json,5.16,Vehicle Companion & Driving
+com_darknessproduction_darknessbot,.json,11.25,Vehicle Companion & Driving
+com_dash_car_cam_speedometer_dashboard,.json,11.55,Vehicle Companion & Driving
+com_dena_automotive_taxibell,.json,8.69,Vehicle Companion & Driving
+com_directed_android_viper,.json,9.27,Vehicle Companion & Driving
+com_drivers4me_companion,.json,10.08,Vehicle Companion & Driving
+com_ea_evowner,.json,9.83,Vehicle Companion & Driving
+com_evolv,.json,7.36,Vehicle Companion & Driving
+com_ford_fcsdriverinterface,.json,10.59,Vehicle Companion & Driving
+com_google_android_projection_gearhead,.json,4.27,Vehicle Companion & Driving
+com_headupnav_demo,.json,11.39,Vehicle Companion & Driving
+com_hyundai_mobility22,.json,8.82,Vehicle Companion & Driving
+com_intest_thailand_v2x,.json,1.22,Vehicle Companion & Driving
+com_karayagiz_drivvo,.json,11.04,Vehicle Companion & Driving
+com_keyconnect_android,.json,9.84,Vehicle Companion & Driving
+com_loby_hb_SENCOR,.json,3.24,Vehicle Companion & Driving
+com_mahle_sbs,.json,9.31,Vehicle Companion & Driving
+com_mireo_rtasmartdrive,.json,12.27,Vehicle Companion & Driving
+com_mirrorLink_tvScreen,.json,11.34,Vehicle Companion & Driving
+com_msil_suzukiconnect_generation_2,.json,8.36,Vehicle Companion & Driving
+com_nstx_tesla,.json,11.07,Vehicle Companion & Driving
+com_porsche_one,.json,6.24,Vehicle Companion & Driving
+com_softpulse_find_parked_car_location,.json,11.12,Vehicle Companion & Driving
+com_stationdm_bluelink,.json,9.49,Vehicle Companion & Driving
+com_teslamotors_tesla,.json,6.06,Vehicle Companion & Driving
+com_tima_app_carmirrorlink_carmirrorapp,.json,11.23,Vehicle Companion & Driving
+com_tiwag_mobility,.json,11.17,Vehicle Companion & Driving
+com_trailbyte_driveone,.json,11.68,Vehicle Companion & Driving
+com_volkswagen_weconnect,.json,5.47,Vehicle Companion & Driving
+com_wattapp_electricpe,.json,10.87,Vehicle Companion & Driving
+com_yongfengshun,.json,3.81,Vehicle Companion & Driving
+com_youfs_cn,.json,3.86,Vehicle Companion & Driving
+com_yunji_deruiz,.json,10.14,Vehicle Companion & Driving
+com_zydtech_ato,.json,10.98,Vehicle Companion & Driving
+de_bmw_connected_mobile20_row,.json,6.01,Vehicle Companion & Driving
+de_mini_connected_mobile20_row,.json,6.56,Vehicle Companion & Driving
+fr_sd_taada,.json,10.89,Vehicle Companion & Driving
+key_connect_car_remote,.json,10.01,Vehicle Companion & Driving
+uk_co_motability_hub,.json,10.32,Vehicle Companion & Driving
+vn_vinfast_ecosystem,.json,8.57,Vehicle Companion & Driving
