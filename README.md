@@ -1,6 +1,4 @@
-# mobility_apps_analysis
-Smart Mobility Applications security weakness analysis
-# APKHunt Analysis Results of 1,630 Mobility & Transportation APKs (JSON)
+# Understanding the Security of Smart Mobility Applications: A Large-Scale Empirical Study
 
 [![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24762651)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
