@@ -52,11 +52,12 @@ with open("com_xatori_Plugshare.json", "r", encoding="utf-8") as f:
 
 print(report.keys())
 ```
-
+<!-- 
 ## 📝 How to Cite
 If you use this dataset in your research, please cite the Zenodo record:
 
 > Sylla, M. (2026). *APKHunt analysis results of 1630 APKs in JSON* (Version v1) [Data set]. Florida Polytechnic University / Zenodo. https://doi.org/10.5281/zenodo.24762651
+-->
 
 ## ⚖️ License
 This dataset is licensed under the **[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org)** license.
